@@ -1,0 +1,60 @@
+{
+  "V01": {
+    "launch": "main.report",
+    "seed": [
+      "D06",
+      "D15",
+      "D16"
+    ],
+    "replace": {
+      "D17": "D31"
+    },
+    "scopeOnly": [
+      "D31",
+      "D32"
+    ],
+    "review": [
+      "D32"
+    ],
+    "fields": [
+      "V01a-1",
+      "V01a-2"
+    ]
+  },
+  "V02": {
+    "launch": "main.report",
+    "seed": [
+      "D06"
+    ],
+    "replace": {
+      "D18": "D40"
+    },
+    "excluded": [
+      "D19",
+      "D20",
+      "D29",
+      "D30"
+    ],
+    "fields": [
+      "V02a-1"
+    ]
+  },
+  "X01": {
+    "launch": "main.report",
+    "seed": [
+      "D01",
+      "D02",
+      "D05",
+      "D06",
+      "D13",
+      "D15",
+      "D21",
+      "D27",
+      "D25"
+    ],
+    "review": [
+      "D37",
+      "D38"
+    ]
+  }
+}

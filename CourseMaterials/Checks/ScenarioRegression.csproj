@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <OutputType>Exe</OutputType>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="ScenarioRegression.cs" />
+    <Compile Include="../../Assets/BankVR/Scripts/ScenarioData.cs" />
+    <Compile Include="../../Assets/BankVR/Scripts/ScenarioManager.cs" />
+    <Compile Include="../../Assets/BankVR/Scripts/ScoreManager.cs" />
+    <Compile Include="../../Assets/BankVR/Scripts/ResultManager.cs" />
+    <Reference Include="Newtonsoft.Json" Condition="'$(NewtonsoftPath)' != ''"><HintPath>$(NewtonsoftPath)</HintPath></Reference>
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.2" Condition="'$(NewtonsoftPath)' == ''" />
+  </ItemGroup>
+</Project>

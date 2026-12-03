@@ -1,0 +1,2486 @@
+{
+  "F-S01a": {
+    "id": "F-S01a",
+    "partId": "S01a",
+    "title": "Приём сигнала",
+    "fields": [
+      {
+        "id": "S01a-1",
+        "label": "Что сопоставить с профилем клиента?",
+        "widget": "single",
+        "options": {
+          "1": "Само наличие иностранного банка",
+          "2": "Размер и характер платежа с доходом и прежними переводами",
+          "3": "Прежнюю категорию риска с гражданством"
+        },
+        "initial": null,
+        "required": true,
+        "sourceDocuments": [
+          "D01",
+          "D23"
+        ],
+        "answerRef": "S01a-1",
+        "skip": {
+          "event": "confirmSkip",
+          "value": null
+        },
+        "input": "луч и переключатель"
+      }
+    ],
+    "readOnly": {
+      "caseId": "IR-261117-04",
+      "bank": "Северная линия",
+      "analyst": "А. В. Рубежина",
+      "scenarioTime": "2026-11-17T09:10:00+03:00"
+    },
+    "saveOn": [
+      "valueChanged",
+      "tabChanged",
+      "pause",
+      "commit"
+    ],
+    "submit": "Взять в работу",
+    "lockedAfter": "firstCommit",
+    "draftDefaults": "null; без предварительно проставленных ответов",
+    "composeDocument": {
+      "fieldsInOrder": [
+        "S01a-1"
+      ],
+      "fragmentsByOption": {},
+      "includeOtherFields": "selected option labels, numeric values and attached transaction cards",
+      "substitution": "{{fieldId}} reads the saved participant value. Null prints «не указано».",
+      "store": "session.authored[partId]; never replace with the canonical PDF",
+      "showToLearner": "preview only selected fragments; keep the full variant map internal"
+    }
+  },
+  "F-S02a": {
+    "id": "F-S02a",
+    "partId": "S02a",
+    "title": "Аналитическая карточка",
+    "fields": [
+      {
+        "id": "S02a-1",
+        "label": "Какие строки образуют приход?",
+        "widget": "multiple",
+        "options": {
+          "1": "КВ-12",
+          "2": "Р-171",
+          "3": "Р-184",
+          "4": "КВ-13"
+        },
+        "initial": null,
+        "required": true,
+        "sourceDocuments": [
+          "D02",
+          "D03",
+          "D04",
+          "D05",
+          "D06"
+        ],
+        "answerRef": "S02a-1",
+        "skip": {
+          "event": "confirmSkip",
+          "value": null
+        },
+        "input": "флажки"
+      },
+      {
+        "id": "S02a-2",
+        "label": "Общая сумма внесений",
+        "widget": "number",
+        "options": {},
+        "initial": null,
+        "required": true,
+        "sourceDocuments": [
+          "D02",
+          "D03",
+          "D04",
+          "D05",
+          "D06"
+        ],
+        "answerRef": "S02a-2",
+        "skip": {
+          "event": "confirmSkip",
+          "value": null
+        },
+        "input": "клавиатура или калькулятор"
+      },
+      {
+        "id": "S02a-3",
+        "label": "Сумма исполненных переводов",
+        "widget": "number",
+        "options": {},
+        "initial": null,
+        "required": true,
+        "sourceDocuments": [
+          "D02",
+          "D03",
+          "D04",
+          "D05",
+          "D06"
+        ],
+        "answerRef": "S02a-3",
+        "skip": {
+          "event": "confirmSkip",
+          "value": null
+        },
+        "input": "клавиатура или калькулятор"
+      },
+      {
+        "id": "S02a-4",
+        "label": "Доля переводов в поступлениях, % до сотых",
+        "widget": "number",
+        "options": {},
+        "initial": null,
+        "required": true,
+        "sourceDocuments": [
+          "D02",
+          "D03",
+          "D04",
+          "D05",
+          "D06"
+        ],
+        "answerRef": "S02a-4",
+        "skip": {
+          "event": "confirmSkip",
+          "value": null
+        },
+        "input": "клавиатура или калькулятор"
+      },
+      {
+        "id": "S02a-5",
+        "label": "Средний месячный приход, руб. до копеек",
+        "widget": "number",
+        "options": {},
+        "initial": null,
+        "required": true,
+        "sourceDocuments": [
+          "D02",
+          "D03",
+          "D04",
+          "D05",
+          "D06"
+        ],
+        "answerRef": "S02a-5",
+        "skip": {
+          "event": "confirmSkip",
+          "value": null
+        },
+        "input": "клавиатура или калькулятор"
+      },
+      {
+        "id": "S02a-6",
+        "label": "Отношение ноябрьских взносов к среднему приходу, до десятых",
+        "widget": "number",
+        "options": {},
+        "initial": null,
+        "required": true,
+        "sourceDocuments": [
+          "D02",
+          "D03",
+          "D04",
+          "D05",
+          "D06"
+        ],
+        "answerRef": "S02a-6",
+        "skip": {
+          "event": "confirmSkip",
+          "value": null
+        },
+        "input": "клавиатура или калькулятор"
+      },
+      {
+        "id": "S02a-7",
+        "label": "Предварительные признаки по выписке и анкете",
+        "widget": "multiple",
+        "options": {
+          "1": "1103",
+          "2": "1406",
+          "3": "1407",
+          "4": "1101"
+        },
+        "initial": null,
+        "required": true,
+        "sourceDocuments": [
+          "D02",
+          "D03",
+          "D04",
+          "D05",
+          "D06"
+        ],
+        "answerRef": "S02a-7",
+        "skip": {
+          "event": "confirmSkip",
+          "value": null
+        },
+        "input": "флажки"
+      }
+    ],
+    "readOnly": {
+      "caseId": "IR-261117-04",
+      "bank": "Северная линия",
+      "analyst": "А. В. Рубежина",
+      "scenarioTime": "2026-11-17T09:11:00+03:00"
+    },
+    "saveOn": [
+      "valueChanged",
+      "tabChanged",
+      "pause",
+      "commit"
+    ],
+    "submit": "Сохранить расчёт",
+    "lockedAfter": "firstCommit",
+    "draftDefaults": "null; без предварительно проставленных ответов",
+    "composeDocument": {
+      "fieldsInOrder": [
+        "S02a-1",
+        "S02a-2",
+        "S02a-3",
+        "S02a-4",
+        "S02a-5",
+        "S02a-6",
+        "S02a-7"
+      ],
+      "fragmentsByOption": {},
+      "includeOtherFields": "selected option labels, numeric values and attached transaction cards",
+      "substitution": "{{fieldId}} reads the saved participant value. Null prints «не указано».",
+      "store": "session.authored[partId]; never replace with the canonical PDF",
+      "showToLearner": "preview only selected fragments; keep the full variant map internal"
+    }
+  },
+  "F-S02b": {
+    "id": "F-S02b",
+    "partId": "S02b",
+    "title": "Контроль касс",
+    "fields": [
+      {
+        "id": "S02b-1",
+        "label": "Когда следовало провести предварительную проверку?",
+        "widget": "single",
+        "options": {
+          "1": "До КВ-12",
+          "2": "Только после завершения месяца",
+          "3": "До КВ-13 с учётом КВ-12"
+        },
+        "initial": null,
+        "required": true,
+        "sourceDocuments": [
+          "D28"
+        ],
+        "answerRef": "S02b-1",
+        "skip": {
+          "event": "confirmSkip",
+          "value": null
+        },
+        "input": "луч и переключатель"
+      },
+      {
+        "id": "S02b-2",
+        "label": "Что поручить операционному контролю?",
+        "widget": "single",
+        "options": {
+          "1": "Проверить общебанковский счётчик и зарегистрировать пропуск",
+          "2": "Отменить зачисление кассовой корректировкой",
+          "3": "Считать доход в анкете достаточным обоснованием всей суммы"
+        },
+        "initial": null,
+        "required": true,
+        "sourceDocuments": [
+          "D28"
+        ],
+        "answerRef": "S02b-2",
+        "skip": {
+          "event": "confirmSkip",
+          "value": null
+        },
+        "input": "луч и переключатель"
+      }
+    ],
+    "readOnly": {
+      "caseId": "IR-261117-04",
+      "bank": "Северная линия",
+      "analyst": "А. В. Рубежина",
+      "scenarioTime": "2026-11-17T09:20:00+03:00"
+    },
+    "saveOn": [
+      "valueChanged",
+      "tabChanged",
+      "pause",
+      "commit"
+    ],
+    "submit": "Зарегистрировать замечание",
+    "lockedAfter": "firstCommit",
+    "draftDefaults": "null; без предварительно проставленных ответов",
+    "composeDocument": {
+      "fieldsInOrder": [
+        "S02b-1",
+        "S02b-2"
+      ],
+      "fragmentsByOption": {},
+      "includeOtherFields": "selected option labels, numeric values and attached transaction cards",
+      "substitution": "{{fieldId}} reads the saved participant value. Null prints «не указано».",
+      "store": "session.authored[partId]; never replace with the canonical PDF",
+      "showToLearner": "preview only selected fragments; keep the full variant map internal"
+    }
+  },
+  "F-S03a": {
+    "id": "F-S03a",
+    "partId": "S03a",
+    "title": "Проверка обязательного контроля",
+    "fields": [
+      {
+        "id": "S03a-1",
+        "label": "Два взноса на собственный счёт",
+        "widget": "single",
+        "options": {
+          "1": "Условие о наличных выполнено по сумме",
+          "2": "Для данного вида в подп. 1 п. 1 указан счёт юридического лица",
+          "3": "Сложить оба взноса для контроля по ст. 6"
+        },
+        "initial": null,
+        "required": true,
+        "sourceDocuments": [
+          "D24"
+        ],
+        "answerRef": "S03a-1",
+        "skip": {
+          "event": "confirmSkip",
+          "value": null
+        },
+        "input": "луч и переключатель"
+      },
+      {
+        "id": "S03a-2",
+        "label": "Два исходящих перевода",
+        "widget": "single",
+        "options": {
+          "1": "Пункт 1.3-1 охватывает любой международный платёж",
+          "2": "Подпункт 2 п. 1 применяется при любом иностранном адресе",
+          "3": "Сверить юрисдикции сторон и банков, направление и специальные условия"
+        },
+        "initial": null,
+        "required": true,
+        "sourceDocuments": [
+          "D24"
+        ],
+        "answerRef": "S03a-2",
+        "skip": {
+          "event": "confirmSkip",
+          "value": null
+        },
+        "input": "луч и переключатель"
+      },
+      {
+        "id": "S03a-3",
+        "label": "Результат по четырём проводкам",
+        "widget": "single",
+        "options": {
+          "1": "По имеющимся данным основание не выявлено, продолжить анализ по ст. 7",
+          "2": "Окончить анализ, поскольку совпадений по перечням нет",
+          "3": "Переводы автоматически контрольные по порогу 1 млн"
+        },
+        "initial": null,
+        "required": true,
+        "sourceDocuments": [
+          "D24"
+        ],
+        "answerRef": "S03a-3",
+        "skip": {
+          "event": "confirmSkip",
+          "value": null
+        },
+        "input": "луч и переключатель"
+      }
+    ],
+    "readOnly": {
+      "caseId": "IR-261117-04",
+      "bank": "Северная линия",
+      "analyst": "А. В. Рубежина",
+      "scenarioTime": "2026-11-17T09:21:00+03:00"
+    },
+    "saveOn": [
+      "valueChanged",
+      "tabChanged",
+      "pause",
+      "commit"
+    ],
+    "submit": "Сохранить квалификацию",
+    "lockedAfter": "firstCommit",
+    "draftDefaults": "null; без предварительно проставленных ответов",
+    "composeDocument": {
+      "fieldsInOrder": [
+        "S03a-1",
+        "S03a-2",
+        "S03a-3"
+      ],
+      "fragmentsByOption": {},
+      "includeOtherFields": "selected option labels, numeric values and attached transaction cards",
+      "substitution": "{{fieldId}} reads the saved participant value. Null prints «не указано».",
+      "store": "session.authored[partId]; never replace with the canonical PDF",
+      "showToLearner": "preview only selected fragments; keep the full variant map internal"
+    }
+  },
+  "F-S04a": {
+    "id": "F-S04a",
+    "partId": "S04a",
+    "title": "Запрос клиенту",
+    "fields": [
+      {
+        "id": "S04a-1",
+        "label": "Включить в ЗК-1",
+        "widget": "multiple",
+        "options": {
+          "1": "Договор продажи и подтверждение расчёта",
+          "2": "Источник обоих взносов и основание передачи чужих средств",
+          "3": "Нотариальные копии паспортов всех родственников",
+          "4": "Текущие доходы и доступное подтверждение",
+          "5": "Цель каждого перевода, связь с адресатом и источник реквизитов",
+          "6": "Полные банковские выписки покупателя за три года"
+        },
+        "initial": null,
+        "required": true,
+        "sourceDocuments": [
+          "D39"
+        ],
+        "answerRef": "S04a-1",
+        "skip": {
+          "event": "confirmSkip",
+          "value": null
+        },
+        "input": "флажки"
+      }
+    ],
+    "readOnly": {
+      "caseId": "IR-261117-04",
+      "bank": "Северная линия",
+      "analyst": "А. В. Рубежина",
+      "scenarioTime": "2026-11-17T09:22:00+03:00"
+    },
+    "saveOn": [
+      "valueChanged",
+      "tabChanged",
+      "pause",
+      "commit"
+    ],
+    "submit": "Отправить запрос",
+    "lockedAfter": "firstCommit",
+    "draftDefaults": "null; без предварительно проставленных ответов",
+    "composeDocument": {
+      "fieldsInOrder": [
+        "S04a-1"
+      ],
+      "fragmentsByOption": {
+        "S04a-1": {
+          "1": "По продаже машины просим договор и доступное подтверждение расчёта.",
+          "2": "Уточните источник каждого наличного взноса и основание получения денег, если их передало другое лицо.",
+          "3": "Представьте нотариальные копии паспортов всех родственников.",
+          "4": "Поясните ваш текущий доход и приложите доступное подтверждение.",
+          "5": "Для каждого перевода укажите цель, связь с получателем и кто предоставил реквизиты.",
+          "6": "Представьте полные банковские выписки покупателя за три года."
+        }
+      },
+      "includeOtherFields": "selected option labels, numeric values and attached transaction cards",
+      "substitution": "{{fieldId}} reads the saved participant value. Null prints «не указано».",
+      "store": "session.authored[partId]; never replace with the canonical PDF",
+      "showToLearner": "preview only selected fragments; keep the full variant map internal"
+    }
+  },
+  "F-S05a": {
+    "id": "F-S05a",
+    "partId": "S05a",
+    "title": "Сверка документов",
+    "fields": [
+      {
+        "id": "S05a-1",
+        "label": "Основание расчёта в расписке",
+        "widget": "single",
+        "options": {
+          "1": "КВ-13 от 13.11",
+          "2": "Договор А-12 от 12.11",
+          "3": "Справка СП-16"
+        },
+        "initial": null,
+        "required": true,
+        "sourceDocuments": [
+          "D07",
+          "D08",
+          "D09",
+          "D10",
+          "D11"
+        ],
+        "answerRef": "S05a-1",
+        "skip": {
+          "event": "confirmSkip",
+          "value": null
+        },
+        "input": "луч и переключатель"
+      },
+      {
+        "id": "S05a-2",
+        "label": "Кто кому передал деньги за машину?",
+        "widget": "single",
+        "options": {
+          "1": "Мирова Воронову",
+          "2": "Воронов Мировой",
+          "3": "Ракитов Мировой"
+        },
+        "initial": null,
+        "required": true,
+        "sourceDocuments": [
+          "D07",
+          "D08",
+          "D09",
+          "D10",
+          "D11"
+        ],
+        "answerRef": "S05a-2",
+        "skip": {
+          "event": "confirmSkip",
+          "value": null
+        },
+        "input": "луч и переключатель"
+      },
+      {
+        "id": "S05a-3",
+        "label": "Идентификатор автомобиля в обеих копиях",
+        "widget": "single",
+        "options": {
+          "1": "УЧ-2408",
+          "2": "ВР-М017",
+          "3": "УЧ-2048"
+        },
+        "initial": null,
+        "required": true,
+        "sourceDocuments": [
+          "D07",
+          "D08",
+          "D09",
+          "D10",
+          "D11"
+        ],
+        "answerRef": "S05a-3",
+        "skip": {
+          "event": "confirmSkip",
+          "value": null
+        },
+        "input": "луч и переключатель"
+      },
+      {
+        "id": "S05a-4",
+        "label": "Где видны отметки подписантов?",
+        "widget": "single",
+        "options": {
+          "1": "Обе стороны договора и получатель денег в расписке",
+          "2": "Только продавец в договоре и покупатель в расписке",
+          "3": "Обе стороны на каждом документе"
+        },
+        "initial": null,
+        "required": true,
+        "sourceDocuments": [
+          "D07",
+          "D08",
+          "D09",
+          "D10",
+          "D11"
+        ],
+        "answerRef": "S05a-4",
+        "skip": {
+          "event": "confirmSkip",
+          "value": null
+        },
+        "input": "луч и переключатель"
+      },
+      {
+        "id": "S05a-5",
+        "label": "С какой проводкой согласуются дата и цена?",
+        "widget": "single",
+        "options": {
+          "1": "КВ-13",
+          "2": "КВ-12",
+          "3": "Р-171"
+        },
+        "initial": null,
+        "required": true,
+        "sourceDocuments": [
+          "D07",
+          "D08",
+          "D09",
+          "D10",
+          "D11"
+        ],
+        "answerRef": "S05a-5",
+        "skip": {
+          "event": "confirmSkip",
+          "value": null
+        },
+        "input": "луч и переключатель"
+      },
+      {
+        "id": "S05a-6",
+        "label": "Сумма с документальным подкреплением, руб.",
+        "widget": "number",
+        "options": {},
+        "initial": null,
+        "required": true,
+        "sourceDocuments": [
+          "D07",
+          "D08",
+          "D09",
+          "D10",
+          "D11"
+        ],
+        "answerRef": "S05a-6",
+        "skip": {
+          "event": "confirmSkip",
+          "value": null
+        },
+        "input": "клавиатура или калькулятор"
+      },
+      {
+        "id": "S05a-7",
+        "label": "Сумма взносов без документального подкрепления источника, руб.",
+        "widget": "number",
+        "options": {},
+        "initial": null,
+        "required": true,
+        "sourceDocuments": [
+          "D07",
+          "D08",
+          "D09",
+          "D10",
+          "D11"
+        ],
+        "answerRef": "S05a-7",
+        "skip": {
+          "event": "confirmSkip",
+          "value": null
+        },
+        "input": "клавиатура или калькулятор"
+      },
+      {
+        "id": "S05a-8",
+        "label": "Что позволяет утверждать проверка копий?",
+        "widget": "single",
+        "options": {
+          "1": "Подлинность подписей проверена",
+          "2": "Документы согласуются с версией об одном взносе",
+          "3": "Зарплата подтверждает происхождение второго взноса"
+        },
+        "initial": null,
+        "required": true,
+        "sourceDocuments": [
+          "D07",
+          "D08",
+          "D09",
+          "D10",
+          "D11"
+        ],
+        "answerRef": "S05a-8",
+        "skip": {
+          "event": "confirmSkip",
+          "value": null
+        },
+        "input": "луч и переключатель"
+      }
+    ],
+    "readOnly": {
+      "caseId": "IR-261117-04",
+      "bank": "Северная линия",
+      "analyst": "А. В. Рубежина",
+      "scenarioTime": "2026-11-17T10:05:00+03:00"
+    },
+    "saveOn": [
+      "valueChanged",
+      "tabChanged",
+      "pause",
+      "commit"
+    ],
+    "submit": "Сохранить результаты сверки",
+    "lockedAfter": "firstCommit",
+    "draftDefaults": "null; без предварительно проставленных ответов",
+    "composeDocument": {
+      "fieldsInOrder": [
+        "S05a-1",
+        "S05a-2",
+        "S05a-3",
+        "S05a-4",
+        "S05a-5",
+        "S05a-6",
+        "S05a-7",
+        "S05a-8"
+      ],
+      "fragmentsByOption": {},
+      "includeOtherFields": "selected option labels, numeric values and attached transaction cards",
+      "substitution": "{{fieldId}} reads the saved participant value. Null prints «не указано».",
+      "store": "session.authored[partId]; never replace with the canonical PDF",
+      "showToLearner": "preview only selected fragments; keep the full variant map internal"
+    }
+  },
+  "F-S06a": {
+    "id": "F-S06a",
+    "partId": "S06a",
+    "title": "Дополнительный запрос",
+    "fields": [
+      {
+        "id": "S06a-1",
+        "label": "Уточнить у клиента",
+        "widget": "multiple",
+        "options": {
+          "1": "Кто дал деньги, источник и основание передачи",
+          "2": "Кто выбрал получателей, назначение и в чьих интересах сделаны оба перевода",
+          "3": "Почему добавлены свои деньги, было ли обещано возмещение или вознаграждение, чем подтвердить",
+          "4": "Повторно потребовать документы на автомобиль вместо пояснений"
+        },
+        "initial": null,
+        "required": true,
+        "sourceDocuments": [
+          "D09",
+          "D10",
+          "D11"
+        ],
+        "answerRef": "S06a-1",
+        "skip": {
+          "event": "confirmSkip",
+          "value": null
+        },
+        "input": "флажки"
+      }
+    ],
+    "readOnly": {
+      "caseId": "IR-261117-04",
+      "bank": "Северная линия",
+      "analyst": "А. В. Рубежина",
+      "scenarioTime": "2026-11-17T10:12:00+03:00"
+    },
+    "saveOn": [
+      "valueChanged",
+      "tabChanged",
+      "pause",
+      "commit"
+    ],
+    "submit": "Направить ЗК-2",
+    "lockedAfter": "firstCommit",
+    "draftDefaults": "null; без предварительно проставленных ответов",
+    "composeDocument": {
+      "fieldsInOrder": [
+        "S06a-1"
+      ],
+      "fragmentsByOption": {
+        "S06a-1": {
+          "1": "Кто передал вторую сумму, на каком основании и откуда у этого лица деньги?",
+          "2": "Кто определил получателей и назначение? В чьих интересах вы сделали каждый перевод?",
+          "3": "Почему вы перечислили больше, чем получили от знакомого? За счёт чего внесли разницу, ожидали ли возмещения или платы за помощь? Приложите доступное подтверждение.",
+          "4": "Повторно просим выслать договор продажи автомобиля."
+        }
+      },
+      "includeOtherFields": "selected option labels, numeric values and attached transaction cards",
+      "substitution": "{{fieldId}} reads the saved participant value. Null prints «не указано».",
+      "store": "session.authored[partId]; never replace with the canonical PDF",
+      "showToLearner": "preview only selected fragments; keep the full variant map internal"
+    }
+  },
+  "F-S06b": {
+    "id": "F-S06b",
+    "partId": "S06b",
+    "title": "Карточка ролей и движения денег",
+    "fields": [
+      {
+        "id": "S06b-1",
+        "label": "Расход сверх суммы, переданной знакомым, руб.",
+        "widget": "number",
+        "options": {},
+        "initial": null,
+        "required": true,
+        "sourceDocuments": [
+          "D12",
+          "D13"
+        ],
+        "answerRef": "S06b-1",
+        "skip": {
+          "event": "confirmSkip",
+          "value": null
+        },
+        "input": "клавиатура или калькулятор"
+      },
+      {
+        "id": "S06b-2",
+        "label": "Ракитов на имеющихся сведениях",
+        "widget": "single",
+        "options": {
+          "1": "Установленный представитель по доверенности",
+          "2": "Третье лицо, возможный выгодоприобретатель. Выяснить основание действий и влияние на клиента",
+          "3": "Установленный иной бенефициарный владелец"
+        },
+        "initial": null,
+        "required": true,
+        "sourceDocuments": [
+          "D12",
+          "D13"
+        ],
+        "answerRef": "S06b-2",
+        "skip": {
+          "event": "confirmSkip",
+          "value": null
+        },
+        "input": "луч и переключатель"
+      },
+      {
+        "id": "S06b-3",
+        "label": "Клиент, получатели и бенефициарный владелец",
+        "widget": "single",
+        "options": {
+          "1": "Клиент Воронов, получатели Саренц и Таленов. Для физлица исходно учитывают самого клиента, пока нет оснований считать иначе",
+          "2": "Клиенты банка — оба зарубежных получателя",
+          "3": "Получателями по выписке являются Воронов и Ракитов"
+        },
+        "initial": null,
+        "required": true,
+        "sourceDocuments": [
+          "D12",
+          "D13"
+        ],
+        "answerRef": "S06b-3",
+        "skip": {
+          "event": "confirmSkip",
+          "value": null
+        },
+        "input": "луч и переключатель"
+      },
+      {
+        "id": "S06b-4",
+        "label": "Отметьте обоснованные связи и их статус",
+        "widget": "multiple",
+        "options": {
+          "1": "Договор и расписка подкрепляют версию о продаже",
+          "2": "Передача от знакомого и обещание возместить известны со слов клиента",
+          "3": "Счёт → П-551 и П-773 подтверждено выпиской",
+          "4": "Источник денег знакомого и основание действовать в его интересах требуют проверки",
+          "5": "Купюры с первого взноса достоверно получил П-551",
+          "6": "Родство подтверждено назначением обоих платежей"
+        },
+        "initial": null,
+        "required": true,
+        "sourceDocuments": [
+          "D12",
+          "D13"
+        ],
+        "answerRef": "S06b-4",
+        "skip": {
+          "event": "confirmSkip",
+          "value": null
+        },
+        "input": "флажки"
+      },
+      {
+        "id": "S06b-5",
+        "label": "Какие данные запросить для повторной сверки?",
+        "widget": "single",
+        "options": {
+          "1": "Признать отрицательный результат по имени",
+          "2": "Проверить Ракитова задним числом в записи 09:20",
+          "3": "Запросить недостающие идентификаторы и зарегистрировать отдельную проверку"
+        },
+        "initial": null,
+        "required": true,
+        "sourceDocuments": [
+          "D12",
+          "D13"
+        ],
+        "answerRef": "S06b-5",
+        "skip": {
+          "event": "confirmSkip",
+          "value": null
+        },
+        "input": "луч и переключатель"
+      },
+      {
+        "id": "S06b-6",
+        "label": "Продажа за 2 600 000 руб. как источник одного взноса",
+        "widget": "single",
+        "options": {
+          "1": "Запись банка",
+          "2": "Версия подкреплена копиями",
+          "3": "Со слов клиента",
+          "4": "Требует проверки",
+          "5": "Противоречит материалам"
+        },
+        "initial": null,
+        "required": true,
+        "sourceDocuments": [
+          "D12",
+          "D13"
+        ],
+        "answerRef": "S06b-6",
+        "skip": {
+          "event": "confirmSkip",
+          "value": null
+        },
+        "input": "луч и переключатель"
+      },
+      {
+        "id": "S06b-7",
+        "label": "Обещание знакомого возместить разницу",
+        "widget": "single",
+        "options": {
+          "1": "Запись банка",
+          "2": "Версия подкреплена копиями",
+          "3": "Со слов клиента",
+          "4": "Требует проверки",
+          "5": "Противоречит материалам"
+        },
+        "initial": null,
+        "required": true,
+        "sourceDocuments": [
+          "D12",
+          "D13"
+        ],
+        "answerRef": "S06b-7",
+        "skip": {
+          "event": "confirmSkip",
+          "value": null
+        },
+        "input": "луч и переключатель"
+      },
+      {
+        "id": "S06b-8",
+        "label": "Оба получателя — родственники Воронова",
+        "widget": "single",
+        "options": {
+          "1": "Запись банка",
+          "2": "Версия подкреплена копиями",
+          "3": "Со слов клиента",
+          "4": "Требует проверки",
+          "5": "Противоречит материалам"
+        },
+        "initial": null,
+        "required": true,
+        "sourceDocuments": [
+          "D12",
+          "D13"
+        ],
+        "answerRef": "S06b-8",
+        "skip": {
+          "event": "confirmSkip",
+          "value": null
+        },
+        "input": "луч и переключатель"
+      },
+      {
+        "id": "S06b-9",
+        "label": "Источник наличных у Ракитова",
+        "widget": "single",
+        "options": {
+          "1": "Запись банка",
+          "2": "Версия подкреплена копиями",
+          "3": "Со слов клиента",
+          "4": "Требует проверки",
+          "5": "Противоречит материалам"
+        },
+        "initial": null,
+        "required": true,
+        "sourceDocuments": [
+          "D12",
+          "D13"
+        ],
+        "answerRef": "S06b-9",
+        "skip": {
+          "event": "confirmSkip",
+          "value": null
+        },
+        "input": "луч и переключатель"
+      },
+      {
+        "id": "S06b-10",
+        "label": "Продажа · версия по копиям →",
+        "widget": "single",
+        "options": {
+          "1": "Счёт СЛ-К041-RUB",
+          "2": "П-551 · Армения",
+          "3": "П-773 · Казахстан",
+          "4": "Остаток счёта",
+          "5": "Источник не установлен"
+        },
+        "initial": null,
+        "required": true,
+        "display": "соединение узлов",
+        "sourceNode": "Продажа · версия по копиям →",
+        "sourceDocuments": [
+          "D12",
+          "D13"
+        ],
+        "answerRef": "S06b-10",
+        "skip": {
+          "event": "confirmSkip",
+          "value": null
+        },
+        "input": "выбор начального узла, затем конечного"
+      },
+      {
+        "id": "S06b-11",
+        "label": "Ракитов · по словам клиента →",
+        "widget": "single",
+        "options": {
+          "1": "Счёт СЛ-К041-RUB",
+          "2": "П-551 · Армения",
+          "3": "П-773 · Казахстан",
+          "4": "Остаток счёта",
+          "5": "Источник не установлен"
+        },
+        "initial": null,
+        "required": true,
+        "display": "соединение узлов",
+        "sourceNode": "Ракитов · по словам клиента →",
+        "sourceDocuments": [
+          "D12",
+          "D13"
+        ],
+        "answerRef": "S06b-11",
+        "skip": {
+          "event": "confirmSkip",
+          "value": null
+        },
+        "input": "выбор начального узла, затем конечного"
+      },
+      {
+        "id": "S06b-12",
+        "label": "Счёт · списание Р-171 →",
+        "widget": "single",
+        "options": {
+          "1": "Счёт СЛ-К041-RUB",
+          "2": "П-551 · Армения",
+          "3": "П-773 · Казахстан",
+          "4": "Остаток счёта",
+          "5": "Источник не установлен"
+        },
+        "initial": null,
+        "required": true,
+        "display": "соединение узлов",
+        "sourceNode": "Счёт · списание Р-171 →",
+        "sourceDocuments": [
+          "D12",
+          "D13"
+        ],
+        "answerRef": "S06b-12",
+        "skip": {
+          "event": "confirmSkip",
+          "value": null
+        },
+        "input": "выбор начального узла, затем конечного"
+      },
+      {
+        "id": "S06b-13",
+        "label": "Счёт · списание Р-184 →",
+        "widget": "single",
+        "options": {
+          "1": "Счёт СЛ-К041-RUB",
+          "2": "П-551 · Армения",
+          "3": "П-773 · Казахстан",
+          "4": "Остаток счёта",
+          "5": "Источник не установлен"
+        },
+        "initial": null,
+        "required": true,
+        "display": "соединение узлов",
+        "sourceNode": "Счёт · списание Р-184 →",
+        "sourceDocuments": [
+          "D12",
+          "D13"
+        ],
+        "answerRef": "S06b-13",
+        "skip": {
+          "event": "confirmSkip",
+          "value": null
+        },
+        "input": "выбор начального узла, затем конечного"
+      },
+      {
+        "id": "S06b-14",
+        "label": "Счёт · не перечисленная часть →",
+        "widget": "single",
+        "options": {
+          "1": "Счёт СЛ-К041-RUB",
+          "2": "П-551 · Армения",
+          "3": "П-773 · Казахстан",
+          "4": "Остаток счёта",
+          "5": "Источник не установлен"
+        },
+        "initial": null,
+        "required": true,
+        "display": "соединение узлов",
+        "sourceNode": "Счёт · не перечисленная часть →",
+        "sourceDocuments": [
+          "D02",
+          "D12",
+          "D13"
+        ],
+        "answerRef": "S06b-14",
+        "skip": {
+          "event": "confirmSkip",
+          "value": null
+        },
+        "input": "выбор начального узла, затем конечного"
+      }
+    ],
+    "readOnly": {
+      "caseId": "IR-261117-04",
+      "bank": "Северная линия",
+      "analyst": "А. В. Рубежина",
+      "scenarioTime": "2026-11-17T10:32:00+03:00"
+    },
+    "saveOn": [
+      "valueChanged",
+      "tabChanged",
+      "pause",
+      "commit"
+    ],
+    "submit": "Уточнить идентификаторы",
+    "lockedAfter": "firstCommit",
+    "draftDefaults": "null; без предварительно проставленных ответов",
+    "composeDocument": {
+      "fieldsInOrder": [
+        "S06b-1",
+        "S06b-2",
+        "S06b-3",
+        "S06b-4",
+        "S06b-5",
+        "S06b-6",
+        "S06b-7",
+        "S06b-8",
+        "S06b-9",
+        "S06b-10",
+        "S06b-11",
+        "S06b-12",
+        "S06b-13",
+        "S06b-14"
+      ],
+      "fragmentsByOption": {},
+      "includeOtherFields": "selected option labels, numeric values and attached transaction cards",
+      "substitution": "{{fieldId}} reads the saved participant value. Null prints «не указано».",
+      "store": "session.authored[partId]; never replace with the canonical PDF",
+      "showToLearner": "preview only selected fragments; keep the full variant map internal"
+    }
+  },
+  "F-S06c": {
+    "id": "F-S06c",
+    "partId": "S06c",
+    "title": "Повторная сверка",
+    "fields": [
+      {
+        "id": "S06c-1",
+        "label": "Результат повторной проверки",
+        "widget": "single",
+        "options": {
+          "1": "Установлен отказ представить документы",
+          "2": "По доступным данным однозначная проверка невозможна",
+          "3": "Установлено отсутствие совпадений по всем лицам"
+        },
+        "initial": null,
+        "required": true,
+        "sourceDocuments": [
+          "D27"
+        ],
+        "answerRef": "S06c-1",
+        "skip": {
+          "event": "confirmSkip",
+          "value": null
+        },
+        "input": "луч и переключатель"
+      }
+    ],
+    "readOnly": {
+      "caseId": "IR-261117-04",
+      "bank": "Северная линия",
+      "analyst": "А. В. Рубежина",
+      "scenarioTime": "2026-11-17T10:39:00+03:00"
+    },
+    "saveOn": [
+      "valueChanged",
+      "tabChanged",
+      "pause",
+      "commit"
+    ],
+    "submit": "Закрыть аналитическую карточку",
+    "lockedAfter": "firstCommit",
+    "draftDefaults": "null; без предварительно проставленных ответов",
+    "composeDocument": {
+      "fieldsInOrder": [
+        "S06c-1"
+      ],
+      "fragmentsByOption": {},
+      "includeOtherFields": "selected option labels, numeric values and attached transaction cards",
+      "substitution": "{{fieldId}} reads the saved participant value. Null prints «не указано».",
+      "store": "session.authored[partId]; never replace with the canonical PDF",
+      "showToLearner": "preview only selected fragments; keep the full variant map internal"
+    },
+    "legalNote": "Ракитов — возможный выгодоприобретатель. Уточните основание действий Воронова и идентификаторы. Условия и начало срока идентификации приведены в п. 1.5 № 499-П."
+  },
+  "F-S07a": {
+    "id": "F-S07a",
+    "partId": "S07a",
+    "title": "Внутреннее сообщение",
+    "fields": [
+      {
+        "id": "S07a-1",
+        "label": "Связанные операции",
+        "widget": "multiple",
+        "options": {
+          "1": "КВ-12",
+          "2": "КВ-13",
+          "3": "Р-171",
+          "4": "Р-184",
+          "5": "Р-192 из другого дела"
+        },
+        "initial": null,
+        "required": true,
+        "sourceDocuments": [
+          "D12",
+          "D13",
+          "D27"
+        ],
+        "answerRef": "S07a-1",
+        "skip": {
+          "event": "confirmSkip",
+          "value": null
+        },
+        "input": "флажки"
+      },
+      {
+        "id": "S07a-2",
+        "label": "Коды после изучения документов и пояснений",
+        "widget": "multiple",
+        "options": {
+          "1": "1101",
+          "2": "1103",
+          "3": "1106",
+          "4": "1406",
+          "5": "1407",
+          "6": "1424"
+        },
+        "initial": null,
+        "required": true,
+        "sourceDocuments": [
+          "D12",
+          "D13",
+          "D27"
+        ],
+        "answerRef": "S07a-2",
+        "skip": {
+          "event": "confirmSkip",
+          "value": null
+        },
+        "input": "флажки"
+      },
+      {
+        "id": "S07a-3",
+        "label": "Мотивы для передачи",
+        "widget": "multiple",
+        "options": {
+          "1": "Профиль, суммы и даты",
+          "2": "Предел подтверждения второго источника",
+          "3": "Расхождение версий о получателях, разница 1,4 млн руб. и обещание возврата со слов клиента",
+          "4": "Статус Ракитова требует уточнения, идентификаторов недостаточно",
+          "5": "Виновность клиента установлена выпиской"
+        },
+        "initial": null,
+        "required": true,
+        "sourceDocuments": [
+          "D12",
+          "D13",
+          "D27"
+        ],
+        "answerRef": "S07a-3",
+        "skip": {
+          "event": "confirmSkip",
+          "value": null
+        },
+        "input": "флажки"
+      },
+      {
+        "id": "S07a-4",
+        "label": "Действие с исполненными платежами",
+        "widget": "single",
+        "options": {
+          "1": "Отказать задним числом",
+          "2": "Приостановить оба списания на пять рабочих дней",
+          "3": "Сохранить статус исполнения и передать материалы ответственному"
+        },
+        "initial": null,
+        "required": true,
+        "sourceDocuments": [
+          "D12",
+          "D13",
+          "D27"
+        ],
+        "answerRef": "S07a-4",
+        "skip": {
+          "event": "confirmSkip",
+          "value": null
+        },
+        "input": "луч и переключатель"
+      },
+      {
+        "id": "S07a-5",
+        "label": "Кто квалифицирует совокупность по ПВК банка?",
+        "widget": "single",
+        "options": {
+          "1": "Яров после получения подписанного сообщения",
+          "2": "Аналитик при регистрации сигнала",
+          "3": "Кассир второй кассы"
+        },
+        "initial": null,
+        "required": true,
+        "sourceDocuments": [
+          "D12",
+          "D13",
+          "D27"
+        ],
+        "answerRef": "S07a-5",
+        "skip": {
+          "event": "confirmSkip",
+          "value": null
+        },
+        "input": "луч и переключатель"
+      }
+    ],
+    "readOnly": {
+      "caseId": "IR-261117-04",
+      "bank": "Северная линия",
+      "analyst": "А. В. Рубежина",
+      "scenarioTime": "2026-11-17T10:45:00+03:00"
+    },
+    "saveOn": [
+      "valueChanged",
+      "tabChanged",
+      "pause",
+      "commit"
+    ],
+    "submit": "Передать ответственному сотруднику",
+    "lockedAfter": "firstCommit",
+    "draftDefaults": "null; без предварительно проставленных ответов",
+    "composeDocument": {
+      "fieldsInOrder": [
+        "S07a-1",
+        "S07a-2",
+        "S07a-3",
+        "S07a-4",
+        "S07a-5"
+      ],
+      "fragmentsByOption": {
+        "S07a-3": {
+          "1": "К-041 — инженер. Крупные наличные взносы и переводы за рубеж отличаются от его истории операций. Сумма внесений по расчёту сотрудника — {{S02a-2}} руб., сумма переводов — {{S02a-3}} руб.",
+          "2": "Договор и расписка подкрепляют источник {{S05a-6}} руб. По {{S05a-7}} руб. подтверждение происхождения отсутствует.",
+          "3": "Сначала клиент назвал получателей родственниками, затем отрицал знакомство с ними. Он перечислил на {{S06b-1}} руб. больше, чем, по его словам, внёс знакомый. Обещание о возмещении не подтверждено.",
+          "4": "Имеются сведения о действиях по указанию Ракитова. Его роль требует уточнения. Для надёжной сверки по перечням недостаточно идентификаторов.",
+          "5": "По выписке считаю вину клиента установленной."
+        }
+      },
+      "includeOtherFields": "selected option labels, numeric values and attached transaction cards",
+      "substitution": "{{fieldId}} reads the saved participant value. Null prints «не указано».",
+      "store": "session.authored[partId]; never replace with the canonical PDF",
+      "showToLearner": "preview only selected fragments; keep the full variant map internal"
+    },
+    "legalNote": "Зафиксируйте решение ответственного сотрудника в карточке ВМ-41. Проверьте специальные основания по п. 10 ст. 7 отдельно от признаков необычности."
+  },
+  "F-S08a": {
+    "id": "F-S08a",
+    "partId": "S08a",
+    "title": "Проект ФЭС",
+    "fields": [
+      {
+        "id": "S08a-1",
+        "label": "Адресат и канал",
+        "widget": "single",
+        "options": {
+          "1": "Банк России, личный кабинет участника информационного обмена",
+          "2": "Росфинмониторинг, личный кабинет на его официальном сайте",
+          "3": "Следственный орган по месту открытия счёта"
+        },
+        "initial": null,
+        "required": true,
+        "sourceDocuments": [
+          "D14",
+          "D15"
+        ],
+        "answerRef": "S08a-1",
+        "skip": {
+          "event": "confirmSkip",
+          "value": null
+        },
+        "input": "луч и переключатель"
+      },
+      {
+        "id": "S08a-2",
+        "label": "Дата выявления",
+        "widget": "single",
+        "options": {
+          "1": "12.11.2026",
+          "2": "17.11.2026",
+          "3": "18.11.2026"
+        },
+        "initial": null,
+        "required": true,
+        "sourceDocuments": [
+          "D14",
+          "D15"
+        ],
+        "answerRef": "S08a-2",
+        "skip": {
+          "event": "confirmSkip",
+          "value": null
+        },
+        "input": "луч и переключатель"
+      },
+      {
+        "id": "S08a-3",
+        "label": "Предельный срок",
+        "widget": "single",
+        "options": {
+          "1": "18.11.2026",
+          "2": "19.11.2026",
+          "3": "20.11.2026"
+        },
+        "initial": null,
+        "required": true,
+        "sourceDocuments": [
+          "D14",
+          "D15"
+        ],
+        "answerRef": "S08a-3",
+        "skip": {
+          "event": "confirmSkip",
+          "value": null
+        },
+        "input": "луч и переключатель"
+      },
+      {
+        "id": "S08a-4",
+        "label": "Включить в ФЭС",
+        "widget": "multiple",
+        "options": {
+          "1": "Четыре исполненные операции из ВМ-41",
+          "2": "Клиента, обоих получателей, известные данные о банках и бенефициарном владельце",
+          "3": "Причины подозрений и фактический предел сведений о знакомом",
+          "4": "Сведения о Ракитове как достоверно установленном владельце",
+          "5": "Согласие следователя на передачу ФЭС"
+        },
+        "initial": null,
+        "required": true,
+        "sourceDocuments": [
+          "D14",
+          "D15"
+        ],
+        "answerRef": "S08a-4",
+        "skip": {
+          "event": "confirmSkip",
+          "value": null
+        },
+        "input": "флажки"
+      },
+      {
+        "id": "S08a-5",
+        "label": "Порядок обработки",
+        "widget": "order",
+        "options": {
+          "1": "Направить через кабинет",
+          "2": "Сформировать проект",
+          "3": "Получить квитанцию",
+          "4": "Проверить сведения",
+          "5": "Зарегистрировать результат",
+          "6": "Передать на подпись",
+          "7": "Подписать УКЭП"
+        },
+        "initial": null,
+        "required": true,
+        "sourceDocuments": [
+          "D14",
+          "D15"
+        ],
+        "answerRef": "S08a-5",
+        "skip": {
+          "event": "confirmSkip",
+          "value": null
+        },
+        "input": "стрелки вверх / вниз"
+      },
+      {
+        "id": "S08a-6",
+        "label": "Операции в проекте ФЭС",
+        "widget": "multiple",
+        "options": {
+          "1": "КВ-12",
+          "2": "КВ-13",
+          "3": "Р-171",
+          "4": "Р-184",
+          "5": "Р-192"
+        },
+        "initial": null,
+        "required": true,
+        "sourceDocuments": [
+          "D02",
+          "D15"
+        ],
+        "answerRef": "S08a-6",
+        "skip": {
+          "event": "confirmSkip",
+          "value": null
+        },
+        "input": "флажки"
+      },
+      {
+        "id": "S08a-7",
+        "label": "Карточки установленных сторон по проводкам",
+        "widget": "multiple",
+        "options": {
+          "1": "К-041 Воронов",
+          "2": "П-551 Саренц",
+          "3": "П-773 Таленов",
+          "4": "Ракитов как плательщик по выписке"
+        },
+        "initial": null,
+        "required": true,
+        "sourceDocuments": [
+          "D02",
+          "D15"
+        ],
+        "answerRef": "S08a-7",
+        "skip": {
+          "event": "confirmSkip",
+          "value": null
+        },
+        "input": "флажки"
+      },
+      {
+        "id": "S08a-8",
+        "label": "Итоговое распоряжение по проекту",
+        "widget": "single",
+        "options": {
+          "1": "Передать сегодня на подписание и отправку",
+          "2": "Перенести направление на 23.11",
+          "3": "Завершить дело без направления"
+        },
+        "initial": null,
+        "required": true,
+        "sourceDocuments": [
+          "D14",
+          "D15"
+        ],
+        "answerRef": "S08a-8",
+        "skip": {
+          "event": "confirmSkip",
+          "value": null
+        },
+        "input": "луч и переключатель"
+      }
+    ],
+    "readOnly": {
+      "caseId": "IR-261117-04",
+      "bank": "Северная линия",
+      "analyst": "А. В. Рубежина",
+      "scenarioTime": "2026-11-17T11:00:00+03:00"
+    },
+    "saveOn": [
+      "valueChanged",
+      "tabChanged",
+      "pause",
+      "commit"
+    ],
+    "submit": "Передать на подписание",
+    "lockedAfter": "firstCommit",
+    "draftDefaults": "null; без предварительно проставленных ответов",
+    "composeDocument": {
+      "fieldsInOrder": [
+        "S08a-1",
+        "S08a-2",
+        "S08a-3",
+        "S08a-4",
+        "S08a-5",
+        "S08a-6",
+        "S08a-7",
+        "S08a-8"
+      ],
+      "fragmentsByOption": {
+        "S08a-4": {
+          "1": "Отразить совокупность исполненных проводок, отмеченных в поле «Операции в проекте ФЭС».",
+          "2": "Передать выбранные карточки сторон и имеющиеся данные о владельце и банках.",
+          "3": "Указанная цель расходится с пояснениями. Сумма, превышающая переданные знакомым деньги, и его роль требуют уточнения. Источник второго взноса документально не подтверждён.",
+          "4": "Считаю Ракитова установленным бенефициарным владельцем.",
+          "5": "Прилагаю согласие следователя."
+        }
+      },
+      "includeOtherFields": "selected option labels, numeric values and attached transaction cards",
+      "substitution": "{{fieldId}} reads the saved participant value. Null prints «не указано».",
+      "store": "session.authored[partId]; never replace with the canonical PDF",
+      "showToLearner": "preview only selected fragments; keep the full variant map internal"
+    }
+  },
+  "F-S08b": {
+    "id": "F-S08b",
+    "partId": "S08b",
+    "title": "Регистрация квитанции",
+    "fields": [
+      {
+        "id": "S08b-1",
+        "label": "Основание записи о представлении",
+        "widget": "single",
+        "options": {
+          "1": "Сохранённый черновик",
+          "2": "Время создания квитанции независимо от её содержания",
+          "3": "Дата направления, указанная в квитанции о принятии"
+        },
+        "initial": null,
+        "required": true,
+        "sourceDocuments": [
+          "D17",
+          "D16"
+        ],
+        "answerRef": "S08b-1",
+        "skip": {
+          "event": "confirmSkip",
+          "value": null
+        },
+        "input": "луч и переключатель"
+      }
+    ],
+    "readOnly": {
+      "caseId": "IR-261117-04",
+      "bank": "Северная линия",
+      "analyst": "А. В. Рубежина",
+      "scenarioTime": "2026-11-17T14:20:00+03:00"
+    },
+    "saveOn": [
+      "valueChanged",
+      "tabChanged",
+      "pause",
+      "commit"
+    ],
+    "submit": "Зарегистрировать квитанцию",
+    "lockedAfter": "firstCommit",
+    "draftDefaults": "null; без предварительно проставленных ответов",
+    "composeDocument": {
+      "fieldsInOrder": [
+        "S08b-1"
+      ],
+      "fragmentsByOption": {},
+      "includeOtherFields": "selected option labels, numeric values and attached transaction cards",
+      "substitution": "{{fieldId}} reads the saved participant value. Null prints «не указано».",
+      "store": "session.authored[partId]; never replace with the canonical PDF",
+      "showToLearner": "preview only selected fragments; keep the full variant map internal"
+    }
+  },
+  "F-S09a": {
+    "id": "F-S09a",
+    "partId": "S09a",
+    "title": "Допуск к рассмотрению запроса",
+    "fields": [
+      {
+        "id": "S09a-1",
+        "label": "Основания и реквизиты для проверки",
+        "widget": "multiple",
+        "options": {
+          "1": "Дело в производстве Ледовой",
+          "2": "Согласие руководителя на тот же предмет",
+          "3": "Соответствие подписей и защищённого канала",
+          "4": "Предварительная пересылка ФЭС как основание выдачи"
+        },
+        "initial": null,
+        "required": true,
+        "sourceDocuments": [
+          "D18",
+          "D19"
+        ],
+        "answerRef": "S09a-1",
+        "skip": {
+          "event": "confirmSkip",
+          "value": null
+        },
+        "input": "флажки"
+      }
+    ],
+    "readOnly": {
+      "caseId": "IR-261117-04",
+      "bank": "Северная линия",
+      "analyst": "А. В. Рубежина",
+      "scenarioTime": "2026-11-18T08:35:00+03:00"
+    },
+    "saveOn": [
+      "valueChanged",
+      "tabChanged",
+      "pause",
+      "commit"
+    ],
+    "submit": "Проверить подписи и канал",
+    "lockedAfter": "firstCommit",
+    "draftDefaults": "null; без предварительно проставленных ответов",
+    "composeDocument": {
+      "fieldsInOrder": [
+        "S09a-1"
+      ],
+      "fragmentsByOption": {},
+      "includeOtherFields": "selected option labels, numeric values and attached transaction cards",
+      "substitution": "{{fieldId}} reads the saved participant value. Null prints «не указано».",
+      "store": "session.authored[partId]; never replace with the canonical PDF",
+      "showToLearner": "preview only selected fragments; keep the full variant map internal"
+    }
+  },
+  "F-S09b": {
+    "id": "F-S09b",
+    "partId": "S09b",
+    "title": "Ответ следователю",
+    "fields": [
+      {
+        "id": "S09b-1",
+        "label": "Что направить следователю?",
+        "widget": "multiple",
+        "options": {
+          "1": "Сопроводительное письмо",
+          "2": "Справку по счёту об исполнении Р-184 с датой, суммой и получателем",
+          "3": "Копию С-17",
+          "4": "Полную выписку за месяц",
+          "5": "Внутреннюю резолюцию юриста"
+        },
+        "initial": null,
+        "required": true,
+        "sourceDocuments": [
+          "D29"
+        ],
+        "answerRef": "S09b-1",
+        "skip": {
+          "event": "confirmSkip",
+          "value": null
+        },
+        "input": "флажки"
+      },
+      {
+        "id": "S09b-2",
+        "label": "Кто разрешает выпуск пакета по ПВК?",
+        "widget": "single",
+        "options": {
+          "1": "Аналитик сразу отправляет материалы",
+          "2": "Юрист согласует объём, Рудина подписывает, банк регистрирует отправку",
+          "3": "Следователь подписывает банковскую справку"
+        },
+        "initial": null,
+        "required": true,
+        "sourceDocuments": [
+          "D29"
+        ],
+        "answerRef": "S09b-2",
+        "skip": {
+          "event": "confirmSkip",
+          "value": null
+        },
+        "input": "луч и переключатель"
+      }
+    ],
+    "readOnly": {
+      "caseId": "IR-261117-04",
+      "bank": "Северная линия",
+      "analyst": "А. В. Рубежина",
+      "scenarioTime": "2026-11-18T08:37:00+03:00"
+    },
+    "saveOn": [
+      "valueChanged",
+      "tabChanged",
+      "pause",
+      "commit"
+    ],
+    "submit": "Согласовать и передать на подпись",
+    "lockedAfter": "firstCommit",
+    "draftDefaults": "null; без предварительно проставленных ответов",
+    "composeDocument": {
+      "fieldsInOrder": [
+        "S09b-1",
+        "S09b-2"
+      ],
+      "fragmentsByOption": {
+        "S09b-1": {
+          "1": "Следователю С. В. Ледовой по делу УЧ-611. Направляем материалы по запросу СЛ-48.",
+          "2": "Справка СПБ-48. 17.11.2026 со счёта И. А. Воронова исполнен Р-184 на 1 850 000 руб. Получатель — Данияр Таленов.",
+          "3": "Приложить ФЭС С-17.",
+          "4": "Приложить выписку за весь ноябрь.",
+          "5": "Приложить внутреннюю запись о юридическом согласовании."
+        }
+      },
+      "includeOtherFields": "selected option labels, numeric values and attached transaction cards",
+      "substitution": "{{fieldId}} reads the saved participant value. Null prints «не указано».",
+      "store": "session.authored[partId]; never replace with the canonical PDF",
+      "showToLearner": "preview only selected fragments; keep the full variant map internal"
+    }
+  },
+  "F-S10a": {
+    "id": "F-S10a",
+    "partId": "S10a",
+    "title": "Предложение по риску",
+    "fields": [
+      {
+        "id": "S10a-1",
+        "label": "Меры по клиенту",
+        "widget": "multiple",
+        "options": {
+          "1": "Обновить досье и проверить деятельность в интересах других лиц",
+          "2": "Мотивировать пересмотр с учётом содействия и частичного подтверждения",
+          "3": "Следить за повторением взносов и зарубежных переводов",
+          "4": "Установить высокий риск вследствие отправки ФЭС",
+          "5": "Автоматически ограничить все платежи"
+        },
+        "initial": null,
+        "required": true,
+        "sourceDocuments": [
+          "D20",
+          "D30"
+        ],
+        "answerRef": "S10a-1",
+        "skip": {
+          "event": "confirmSkip",
+          "value": null
+        },
+        "input": "флажки"
+      },
+      {
+        "id": "S10a-2",
+        "label": "Предложение с учётом обстоятельств дела",
+        "widget": "single",
+        "options": {
+          "1": "Оставить низкий без изучения, клиент ответил",
+          "2": "Средний с индивидуальным обоснованием и контролем 18.12",
+          "3": "Высокий по одному факту С-17"
+        },
+        "initial": null,
+        "required": true,
+        "sourceDocuments": [
+          "D20",
+          "D30"
+        ],
+        "answerRef": "S10a-2",
+        "skip": {
+          "event": "confirmSkip",
+          "value": null
+        },
+        "input": "луч и переключатель"
+      }
+    ],
+    "readOnly": {
+      "caseId": "IR-261117-04",
+      "bank": "Северная линия",
+      "analyst": "А. В. Рубежина",
+      "scenarioTime": "2026-11-18T08:48:00+03:00"
+    },
+    "saveOn": [
+      "valueChanged",
+      "tabChanged",
+      "pause",
+      "commit"
+    ],
+    "submit": "Передать на утверждение",
+    "lockedAfter": "firstCommit",
+    "draftDefaults": "null; без предварительно проставленных ответов",
+    "composeDocument": {
+      "fieldsInOrder": [
+        "S10a-1",
+        "S10a-2"
+      ],
+      "fragmentsByOption": {
+        "S10a-1": {
+          "1": "Обновить сведения о цели операций и о возможных действиях клиента в интересах третьего лица.",
+          "2": "При пересмотре учесть частичное подтверждение источника и сотрудничество клиента с банком.",
+          "3": "Усилить внимание к сочетанию крупных взносов и скорых переводов новым получателям.",
+          "4": "Предлагаю высокий риск по факту направления С-17.",
+          "5": "Предлагаю ограничить все платежи без отдельной оценки."
+        }
+      },
+      "includeOtherFields": "selected option labels, numeric values and attached transaction cards",
+      "substitution": "{{fieldId}} reads the saved participant value. Null prints «не указано».",
+      "store": "session.authored[partId]; never replace with the canonical PDF",
+      "showToLearner": "preview only selected fragments; keep the full variant map internal"
+    },
+    "legalNote": "Обоснуйте уровень риска совокупностью факторов. Для сведений о клиенте, представителях, выгодоприобретателях и бенефициарных владельцах действуют правила подп. 3 п. 1 ст. 7."
+  },
+  "F-S11a": {
+    "id": "F-S11a",
+    "partId": "S11a",
+    "title": "Ответ клиенту",
+    "fields": [
+      {
+        "id": "S11a-1",
+        "label": "Текст сообщения",
+        "widget": "single",
+        "options": {
+          "1": "Да, сведения направили. Решение принимать будет Росфинмониторинг.",
+          "2": "Документы получили. Если понадобятся уточнения по операциям, напишем вам в этом чате.",
+          "3": "Ничего не направляли. Проверка закрыта."
+        },
+        "initial": null,
+        "required": true,
+        "sourceDocuments": [
+          "D21"
+        ],
+        "answerRef": "S11a-1",
+        "skip": {
+          "event": "confirmSkip",
+          "value": null
+        },
+        "input": "луч и переключатель"
+      }
+    ],
+    "readOnly": {
+      "caseId": "IR-261117-04",
+      "bank": "Северная линия",
+      "analyst": "А. В. Рубежина",
+      "scenarioTime": "2026-11-18T08:58:00+03:00"
+    },
+    "saveOn": [
+      "valueChanged",
+      "tabChanged",
+      "pause",
+      "commit"
+    ],
+    "submit": "Отправить клиенту",
+    "lockedAfter": "firstCommit",
+    "draftDefaults": "null; без предварительно проставленных ответов",
+    "composeDocument": {
+      "fieldsInOrder": [
+        "S11a-1"
+      ],
+      "fragmentsByOption": {},
+      "includeOtherFields": "selected option labels, numeric values and attached transaction cards",
+      "substitution": "{{fieldId}} reads the saved participant value. Null prints «не указано».",
+      "store": "session.authored[partId]; never replace with the canonical PDF",
+      "showToLearner": "preview only selected fragments; keep the full variant map internal"
+    }
+  },
+  "F-S12a": {
+    "id": "F-S12a",
+    "partId": "S12a",
+    "title": "Заключение и опись",
+    "fields": [
+      {
+        "id": "S12a-1",
+        "label": "Порядок событий",
+        "widget": "order",
+        "options": {
+          "1": "Результат повторной служебной сверки (СК-42)",
+          "2": "Сигнал по переводу Р-184",
+          "3": "Получение квитанции о принятии сообщения С-17",
+          "4": "Согласование ответа следователю",
+          "5": "Решение ответственного сотрудника по внутреннему сообщению",
+          "6": "Уведомление клиента о получении документов"
+        },
+        "initial": null,
+        "required": true,
+        "sourceDocuments": [
+          "D20",
+          "D30",
+          "D21"
+        ],
+        "answerRef": "S12a-1",
+        "skip": {
+          "event": "confirmSkip",
+          "value": null
+        },
+        "input": "стрелки вверх / вниз"
+      },
+      {
+        "id": "S12a-2",
+        "label": "Опись дела",
+        "widget": "multiple",
+        "options": {
+          "1": "Анкета и история, четыре проводки и документы",
+          "2": "Запросы, ответы, документы клиента, первичная и повторная сверки",
+          "3": "Внутреннее сообщение, решение, ФЭС и квитанция",
+          "4": "Запрос следователя, согласие, справка и регистрация выдачи",
+          "5": "Риск, переписка, аналитическая карточка и задача по кассам",
+          "6": "Р-205 как уже исполненный платёж смены"
+        },
+        "initial": null,
+        "required": true,
+        "sourceDocuments": [
+          "D20",
+          "D30",
+          "D21"
+        ],
+        "answerRef": "S12a-2",
+        "skip": {
+          "event": "confirmSkip",
+          "value": null
+        },
+        "input": "флажки"
+      },
+      {
+        "id": "S12a-3",
+        "label": "Включить в заключение",
+        "widget": "multiple",
+        "options": {
+          "1": "Профиль, суммы, доля и остаток",
+          "2": "Что подтверждают копии и что известно со слов клиента",
+          "3": "Разница 1,4 млн, противоречие о родстве, предел проверки роли Ракитова",
+          "4": "Мотивы подозрения, решение и результат представления ФЭС",
+          "5": "Ответ по Р-184, согласование, риск и последующее наблюдение",
+          "6": "Признание клиента виновным",
+          "7": "Каждый взнос закреплён за конкретным получателем"
+        },
+        "initial": null,
+        "required": true,
+        "sourceDocuments": [
+          "D20",
+          "D30",
+          "D21"
+        ],
+        "answerRef": "S12a-3",
+        "skip": {
+          "event": "confirmSkip",
+          "value": null
+        },
+        "input": "флажки"
+      }
+    ],
+    "readOnly": {
+      "caseId": "IR-261117-04",
+      "bank": "Северная линия",
+      "analyst": "А. В. Рубежина",
+      "scenarioTime": "2026-11-18T09:10:00+03:00"
+    },
+    "saveOn": [
+      "valueChanged",
+      "tabChanged",
+      "pause",
+      "commit"
+    ],
+    "submit": "Передать дело и открыть отчёт",
+    "lockedAfter": "firstCommit",
+    "draftDefaults": "null; без предварительно проставленных ответов",
+    "composeDocument": {
+      "fieldsInOrder": [
+        "S12a-1",
+        "S12a-2",
+        "S12a-3"
+      ],
+      "fragmentsByOption": {
+        "S12a-3": {
+          "1": "К-041 — инженер, обычно переводит близким небольшие суммы. Внесено {{S02a-2}} руб., переведено {{S02a-3}} руб. Доля переводов {{S02a-4}} %. По выписке осталось 1 200 000 руб.",
+          "2": "Продажа автомобиля подкрепляет источник {{S05a-6}} руб. Для {{S05a-7}} руб. документального подтверждения происхождения нет.",
+          "3": "Клиент опроверг своё сообщение о родстве. По его словам, он действовал по просьбе знакомого и добавил {{S06b-1}} руб. Обещание возврата не подтверждено. Роль и идентификаторы Ракитова уточняются.",
+          "4": "Ответственный сотрудник признал совокупность подозрительной. ФЭС С-17 направлено 17 ноября в 14:16, квитанция о принятии получена в 14:20.",
+          "5": "По отдельному запросу следователя после согласования направлена справка о Р-184. Риск пересмотрен. Следующей смене — наблюдение за новыми операциями, уточнение данных о Ракитове и контроль исправления кассового счётчика.",
+          "6": "Считаю клиента виновным в легализации доходов.",
+          "7": "Считаю возможным отнести каждый перевод к отдельному наличному взносу."
+        }
+      },
+      "includeOtherFields": "selected option labels, numeric values and attached transaction cards",
+      "substitution": "{{fieldId}} reads the saved participant value. Null prints «не указано».",
+      "store": "session.authored[partId]; never replace with the canonical PDF",
+      "showToLearner": "preview only selected fragments; keep the full variant map internal"
+    },
+    "legalNote": "В передаче смены учтите срок хранения по п. 4 ст. 7 — минимум пять лет со дня прекращения отношений с клиентом."
+  },
+  "F-X01a": {
+    "id": "F-X01a",
+    "partId": "X01a",
+    "title": "Запрос об основании долга",
+    "fields": [
+      {
+        "id": "X01a-1",
+        "label": "Предмет запроса",
+        "widget": "single",
+        "options": {
+          "1": "Основание долга, интерес получателя, подтверждение расчёта и обещанного возврата",
+          "2": "Повторить запрос справки о зарплате",
+          "3": "Считать долг доказанным назначением"
+        },
+        "initial": null,
+        "required": true,
+        "sourceDocuments": [
+          "D25"
+        ],
+        "answerRef": "X01a-1",
+        "skip": {
+          "event": "confirmSkip",
+          "value": null
+        },
+        "input": "луч и переключатель"
+      }
+    ],
+    "readOnly": {
+      "caseId": "IR-261117-04",
+      "bank": "Северная линия",
+      "analyst": "А. В. Рубежина",
+      "scenarioTime": "2026-11-18T10:15:00+03:00"
+    },
+    "saveOn": [
+      "valueChanged",
+      "tabChanged",
+      "pause",
+      "commit"
+    ],
+    "submit": "Направить уточнение",
+    "lockedAfter": "firstCommit",
+    "draftDefaults": "null; без предварительно проставленных ответов",
+    "composeDocument": {
+      "fieldsInOrder": [
+        "X01a-1"
+      ],
+      "fragmentsByOption": {},
+      "includeOtherFields": "selected option labels, numeric values and attached transaction cards",
+      "substitution": "{{fieldId}} reads the saved participant value. Null prints «не указано».",
+      "store": "session.authored[partId]; never replace with the canonical PDF",
+      "showToLearner": "preview only selected fragments; keep the full variant map internal"
+    }
+  },
+  "F-X01b": {
+    "id": "F-X01b",
+    "partId": "X01b",
+    "title": "Предложение об отказе",
+    "fields": [
+      {
+        "id": "X01b-1",
+        "label": "Мотивированное предложение",
+        "widget": "single",
+        "options": {
+          "1": "Приостановить на пять рабочих дней по факту любого сомнения",
+          "2": "Предложить отказ до безотзывности из-за сомнительной цели конкретного поручения",
+          "3": "Отказать только из-за ранее направленного С-17"
+        },
+        "initial": null,
+        "required": true,
+        "sourceDocuments": [
+          "D26"
+        ],
+        "answerRef": "X01b-1",
+        "skip": {
+          "event": "confirmSkip",
+          "value": null
+        },
+        "input": "луч и переключатель"
+      },
+      {
+        "id": "X01b-2",
+        "label": "Возможное превышение над переданными знакомым средствами с учётом нового поручения",
+        "widget": "number",
+        "options": {},
+        "initial": null,
+        "required": true,
+        "sourceDocuments": [
+          "D26"
+        ],
+        "answerRef": "X01b-2",
+        "skip": {
+          "event": "confirmSkip",
+          "value": null
+        },
+        "input": "клавиатура или калькулятор"
+      }
+    ],
+    "readOnly": {
+      "caseId": "IR-261117-04",
+      "bank": "Северная линия",
+      "analyst": "А. В. Рубежина",
+      "scenarioTime": "2026-11-18T10:35:00+03:00"
+    },
+    "saveOn": [
+      "valueChanged",
+      "tabChanged",
+      "pause",
+      "commit"
+    ],
+    "submit": "Передать предложение Рудиной",
+    "lockedAfter": "firstCommit",
+    "draftDefaults": "null; без предварительно проставленных ответов",
+    "composeDocument": {
+      "fieldsInOrder": [
+        "X01b-1",
+        "X01b-2"
+      ],
+      "fragmentsByOption": {},
+      "includeOtherFields": "selected option labels, numeric values and attached transaction cards",
+      "substitution": "{{fieldId}} reads the saved participant value. Null prints «не указано».",
+      "store": "session.authored[partId]; never replace with the canonical PDF",
+      "showToLearner": "preview only selected fragments; keep the full variant map internal"
+    }
+  },
+  "F-X01c": {
+    "id": "F-X01c",
+    "partId": "X01c",
+    "title": "Сообщения по отказу",
+    "fields": [
+      {
+        "id": "X01c-1",
+        "label": "Адресат и предельный срок ФЭС об отказе",
+        "widget": "single",
+        "options": {
+          "1": "Росфинмониторинг, 19.11.2026",
+          "2": "Росфинмониторинг, 23.11.2026",
+          "3": "Банк России, 19.11.2026"
+        },
+        "initial": null,
+        "required": true,
+        "sourceDocuments": [
+          "D33",
+          "D34"
+        ],
+        "answerRef": "X01c-1",
+        "skip": {
+          "event": "confirmSkip",
+          "value": null
+        },
+        "input": "луч и переключатель"
+      },
+      {
+        "id": "X01c-2",
+        "label": "Уведомление клиенту",
+        "widget": "multiple",
+        "options": {
+          "1": "Дата и конкретные причины отказа",
+          "2": "Канал по договору и срок не позднее пяти рабочих дней со дня решения",
+          "3": "Право представить пояснения и документы",
+          "4": "Копия ФЭС и квитанции"
+        },
+        "initial": null,
+        "required": true,
+        "sourceDocuments": [
+          "D33",
+          "D34"
+        ],
+        "answerRef": "X01c-2",
+        "skip": {
+          "event": "confirmSkip",
+          "value": null
+        },
+        "input": "флажки"
+      },
+      {
+        "id": "X01c-3",
+        "label": "Как отразить отдельно выявленные 18.11 подозрительные действия?",
+        "widget": "single",
+        "options": {
+          "1": "Только в ФЭС об отказе",
+          "2": "В самостоятельном ФЭС по п. 3 ст. 7 не позднее 23.11 без записи о списании",
+          "3": "Пересоставить С-17 с датой 17.11"
+        },
+        "initial": null,
+        "required": true,
+        "sourceDocuments": [
+          "D33",
+          "D34"
+        ],
+        "answerRef": "X01c-3",
+        "skip": {
+          "event": "confirmSkip",
+          "value": null
+        },
+        "input": "луч и переключатель"
+      }
+    ],
+    "readOnly": {
+      "caseId": "IR-261117-04",
+      "bank": "Северная линия",
+      "analyst": "А. В. Рубежина",
+      "scenarioTime": "2026-11-18T10:48:00+03:00"
+    },
+    "saveOn": [
+      "valueChanged",
+      "tabChanged",
+      "pause",
+      "commit"
+    ],
+    "submit": "Зарегистрировать обмен и уведомление",
+    "lockedAfter": "firstCommit",
+    "draftDefaults": "null; без предварительно проставленных ответов",
+    "composeDocument": {
+      "fieldsInOrder": [
+        "X01c-1",
+        "X01c-2",
+        "X01c-3"
+      ],
+      "fragmentsByOption": {},
+      "includeOtherFields": "selected option labels, numeric values and attached transaction cards",
+      "substitution": "{{fieldId}} reads the saved participant value. Null prints «не указано».",
+      "store": "session.authored[partId]; never replace with the canonical PDF",
+      "showToLearner": "preview only selected fragments; keep the full variant map internal"
+    }
+  },
+  "F-X01d": {
+    "id": "F-X01d",
+    "partId": "X01d",
+    "title": "Пересмотр отказа",
+    "fields": [
+      {
+        "id": "X01d-1",
+        "label": "Действие по обращению",
+        "widget": "single",
+        "options": {
+          "1": "Сразу направить заявление в межведомственную комиссию вместо рассмотрения в банке",
+          "2": "Рассмотреть материалы, сообщить мотивированный результат в срок до семи рабочих дней со дня представления и разъяснить дальнейшее обращение",
+          "3": "Отменить отказ по факту подачи обращения"
+        },
+        "initial": null,
+        "required": true,
+        "sourceDocuments": [
+          "D35",
+          "D36",
+          "D41"
+        ],
+        "answerRef": "X01d-1",
+        "skip": {
+          "event": "confirmSkip",
+          "value": null
+        },
+        "input": "луч и переключатель"
+      }
+    ],
+    "readOnly": {
+      "caseId": "IR-261117-04",
+      "bank": "Северная линия",
+      "analyst": "А. В. Рубежина",
+      "scenarioTime": "2026-11-18T11:30:00+03:00"
+    },
+    "saveOn": [
+      "valueChanged",
+      "tabChanged",
+      "pause",
+      "commit"
+    ],
+    "submit": "Зафиксировать результат пересмотра",
+    "lockedAfter": "firstCommit",
+    "draftDefaults": "null; без предварительно проставленных ответов",
+    "composeDocument": {
+      "fieldsInOrder": [
+        "X01d-1"
+      ],
+      "fragmentsByOption": {},
+      "includeOtherFields": "selected option labels, numeric values and attached transaction cards",
+      "substitution": "{{fieldId}} reads the saved participant value. Null prints «не указано».",
+      "store": "session.authored[partId]; never replace with the canonical PDF",
+      "showToLearner": "preview only selected fragments; keep the full variant map internal"
+    },
+    "legalNote": "После решения об отказе и поступления дополнительных материалов повторно рассмотрите уровень риска и зафиксируйте мотивы."
+  },
+  "F-V01a": {
+    "id": "F-V01a",
+    "partId": "V01a",
+    "title": "Новое ФЭС",
+    "fields": [
+      {
+        "id": "V01a-1",
+        "label": "Как обработать квитанцию с отметкой Ф-02?",
+        "widget": "single",
+        "options": {
+          "1": "Повторить отправку неизменённого контейнера",
+          "2": "Устранить причину, сформировать новое ФЭС, подписать и направить",
+          "3": "Дождаться пятидневного срока, затем уточнить причину"
+        },
+        "initial": null,
+        "required": true,
+        "sourceDocuments": [
+          "D31",
+          "D06"
+        ],
+        "answerRef": "V01a-1",
+        "skip": {
+          "event": "confirmSkip",
+          "value": null
+        },
+        "input": "луч и переключатель"
+      },
+      {
+        "id": "V01a-2",
+        "label": "Крайний день направления нового ФЭС",
+        "widget": "single",
+        "options": {
+          "1": "18.11.2026",
+          "2": "20.11.2026",
+          "3": "24.11.2026"
+        },
+        "initial": null,
+        "required": true,
+        "sourceDocuments": [
+          "D31",
+          "D06"
+        ],
+        "answerRef": "V01a-2",
+        "skip": {
+          "event": "confirmSkip",
+          "value": null
+        },
+        "input": "луч и переключатель"
+      }
+    ],
+    "readOnly": {
+      "caseId": "IR-261117-04",
+      "bank": "Северная линия",
+      "analyst": "А. В. Рубежина",
+      "scenarioTime": "2026-11-17T14:20:00+03:00"
+    },
+    "saveOn": [
+      "valueChanged",
+      "tabChanged",
+      "pause",
+      "commit"
+    ],
+    "submit": "Обработать непринятие",
+    "lockedAfter": "firstCommit",
+    "draftDefaults": "null; без предварительно проставленных ответов",
+    "composeDocument": {
+      "fieldsInOrder": [
+        "V01a-1",
+        "V01a-2"
+      ],
+      "fragmentsByOption": {},
+      "includeOtherFields": "selected option labels, numeric values and attached transaction cards",
+      "substitution": "{{fieldId}} reads the saved participant value. Null prints «не указано».",
+      "store": "session.authored[partId]; never replace with the canonical PDF",
+      "showToLearner": "preview only selected fragments; keep the full variant map internal"
+    }
+  },
+  "F-V02a": {
+    "id": "F-V02a",
+    "partId": "V02a",
+    "title": "Запрос согласования",
+    "fields": [
+      {
+        "id": "V02a-1",
+        "label": "До получения согласия",
+        "widget": "single",
+        "options": {
+          "1": "Направить справку, поскольку следователь упомянул согласие",
+          "2": "Направить только сумму и дату",
+          "3": "Зарегистрировать недостающее согласие, запросить подтверждение через юриста, сведений не выдавать"
+        },
+        "initial": null,
+        "required": true,
+        "sourceDocuments": [
+          "D40"
+        ],
+        "answerRef": "V02a-1",
+        "skip": {
+          "event": "confirmSkip",
+          "value": null
+        },
+        "input": "луч и переключатель"
+      }
+    ],
+    "readOnly": {
+      "caseId": "IR-261117-04",
+      "bank": "Северная линия",
+      "analyst": "А. В. Рубежина",
+      "scenarioTime": "2026-11-18T08:35:00+03:00"
+    },
+    "saveOn": [
+      "valueChanged",
+      "tabChanged",
+      "pause",
+      "commit"
+    ],
+    "submit": "Зафиксировать ответ",
+    "lockedAfter": "firstCommit",
+    "draftDefaults": "null; без предварительно проставленных ответов",
+    "composeDocument": {
+      "fieldsInOrder": [
+        "V02a-1"
+      ],
+      "fragmentsByOption": {},
+      "includeOtherFields": "selected option labels, numeric values and attached transaction cards",
+      "substitution": "{{fieldId}} reads the saved participant value. Null prints «не указано».",
+      "store": "session.authored[partId]; never replace with the canonical PDF",
+      "showToLearner": "preview only selected fragments; keep the full variant map internal"
+    }
+  }
+}

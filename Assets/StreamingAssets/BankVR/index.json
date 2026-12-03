@@ -1,0 +1,289 @@
+{
+  "D01": {
+    "title": "Анкета физического лица",
+    "pdf": "PDF/D01.pdf",
+    "master": "PNG/D01.png",
+    "reader": "VR/D01.png",
+    "preview": "Thumb/D01.png"
+  },
+  "D02": {
+    "title": "Выписка по текущему счёту",
+    "pdf": "PDF/D02.pdf",
+    "master": "PNG/D02.png",
+    "reader": "VR/D02.png",
+    "preview": "Thumb/D02.png"
+  },
+  "D03": {
+    "title": "Приходный кассовый документ",
+    "pdf": "PDF/D03.pdf",
+    "master": "PNG/D03.png",
+    "reader": "VR/D03.png",
+    "preview": "Thumb/D03.png"
+  },
+  "D04": {
+    "title": "Приходный кассовый документ",
+    "pdf": "PDF/D04.pdf",
+    "master": "PNG/D04.png",
+    "reader": "VR/D04.png",
+    "preview": "Thumb/D04.png"
+  },
+  "D05": {
+    "title": "Подтверждение трансграничного перевода",
+    "pdf": "PDF/D05.pdf",
+    "master": "PNG/D05.png",
+    "reader": "VR/D05.png",
+    "preview": "Thumb/D05.png"
+  },
+  "D06": {
+    "title": "Подтверждение трансграничного перевода",
+    "pdf": "PDF/D06.pdf",
+    "master": "PNG/D06.png",
+    "reader": "VR/D06.png",
+    "preview": "Thumb/D06.png"
+  },
+  "D07": {
+    "title": "Договор купли-продажи автомобиля",
+    "pdf": "PDF/D07.pdf",
+    "master": "PNG/D07.png",
+    "reader": "VR/D07.png",
+    "preview": "Thumb/D07.png"
+  },
+  "D08": {
+    "title": "Расписка в получении денежных средств",
+    "pdf": "PDF/D08.pdf",
+    "master": "PNG/D08.png",
+    "reader": "VR/D08.png",
+    "preview": "Thumb/D08.png"
+  },
+  "D09": {
+    "title": "Справка о доходе работника",
+    "pdf": "PDF/D09.pdf",
+    "master": "PNG/D09.png",
+    "reader": "VR/D09.png",
+    "preview": "Thumb/D09.png"
+  },
+  "D10": {
+    "title": "Запрос документов и пояснений",
+    "pdf": "PDF/D10.pdf",
+    "master": "PNG/D10.png",
+    "reader": "VR/D10.png",
+    "preview": "Thumb/D10.png"
+  },
+  "D11": {
+    "title": "Ответ на запрос банка",
+    "pdf": "PDF/D11.pdf",
+    "master": "PNG/D11.png",
+    "reader": "VR/D11.png",
+    "preview": "Thumb/D11.png"
+  },
+  "D12": {
+    "title": "Дополнительный запрос",
+    "pdf": "PDF/D12.pdf",
+    "master": "PNG/D12.png",
+    "reader": "VR/D12.png",
+    "preview": "Thumb/D12.png"
+  },
+  "D13": {
+    "title": "Дополнительное пояснение клиента",
+    "pdf": "PDF/D13.pdf",
+    "master": "PNG/D13.png",
+    "reader": "VR/D13.png",
+    "preview": "Thumb/D13.png"
+  },
+  "D14": {
+    "title": "Внутреннее сообщение о необычных операциях",
+    "pdf": "PDF/D14.pdf",
+    "master": "PNG/D14.png",
+    "reader": "VR/D14.png",
+    "preview": "Thumb/D14.png"
+  },
+  "D15": {
+    "title": "Решение ответственного сотрудника",
+    "pdf": "PDF/D15.pdf",
+    "master": "PNG/D15.png",
+    "reader": "VR/D15.png",
+    "preview": "Thumb/D15.png"
+  },
+  "D16": {
+    "title": "Формализованное электронное сообщение",
+    "pdf": "PDF/D16.pdf",
+    "master": "PNG/D16.png",
+    "reader": "VR/D16.png",
+    "preview": "Thumb/D16.png"
+  },
+  "D17": {
+    "title": "Квитанция о принятии ФЭС",
+    "pdf": "PDF/D17.pdf",
+    "master": "PNG/D17.png",
+    "reader": "VR/D17.png",
+    "preview": "Thumb/D17.png"
+  },
+  "D18": {
+    "title": "Запрос о выдаче справки по счёту",
+    "pdf": "PDF/D18.pdf",
+    "master": "PNG/D18.png",
+    "reader": "VR/D18.png",
+    "preview": "Thumb/D18.png"
+  },
+  "D19": {
+    "title": "Согласие руководителя следственного органа",
+    "pdf": "PDF/D19.pdf",
+    "master": "PNG/D19.png",
+    "reader": "VR/D19.png",
+    "preview": "Thumb/D19.png"
+  },
+  "D20": {
+    "title": "Ответ банка и справка об исполнении перевода",
+    "pdf": "PDF/D20.pdf",
+    "master": "PNG/D20.png",
+    "reader": "VR/D20.png",
+    "preview": "Thumb/D20.png"
+  },
+  "D21": {
+    "title": "Решение о пересмотре уровня риска",
+    "pdf": "PDF/D21.pdf",
+    "master": "PNG/D21.png",
+    "reader": "VR/D21.png",
+    "preview": "Thumb/D21.png"
+  },
+  "D22": {
+    "title": "Заключение по итогам смены",
+    "pdf": "PDF/D22.pdf",
+    "master": "PNG/D22.png",
+    "reader": "VR/D22.png",
+    "preview": "Thumb/D22.png"
+  },
+  "D23": {
+    "title": "История обычных операций",
+    "pdf": "PDF/D23.pdf",
+    "master": "PNG/D23.png",
+    "reader": "VR/D23.png",
+    "preview": "Thumb/D23.png"
+  },
+  "D24": {
+    "title": "Служебная сверка по делу",
+    "pdf": "PDF/D24.pdf",
+    "master": "PNG/D24.png",
+    "reader": "VR/D24.png",
+    "preview": "Thumb/D24.png"
+  },
+  "D25": {
+    "title": "Новое платёжное распоряжение",
+    "pdf": "PDF/D25.pdf",
+    "master": "PNG/D25.png",
+    "reader": "VR/D25.png",
+    "preview": "Thumb/D25.png"
+  },
+  "D26": {
+    "title": "Пояснение к новому распоряжению",
+    "pdf": "PDF/D26.pdf",
+    "master": "PNG/D26.png",
+    "reader": "VR/D26.png",
+    "preview": "Thumb/D26.png"
+  },
+  "D27": {
+    "title": "Повторная сверка по сведениям клиента",
+    "pdf": "PDF/D27.pdf",
+    "master": "PNG/D27.png",
+    "reader": "VR/D27.png",
+    "preview": "Thumb/D27.png"
+  },
+  "D28": {
+    "title": "Журнал кассового контроля",
+    "pdf": "PDF/D28.pdf",
+    "master": "PNG/D28.png",
+    "reader": "VR/D28.png",
+    "preview": "Thumb/D28.png"
+  },
+  "D29": {
+    "title": "Проверка электронных реквизитов",
+    "pdf": "PDF/D29.pdf",
+    "master": "PNG/D29.png",
+    "reader": "VR/D29.png",
+    "preview": "Thumb/D29.png"
+  },
+  "D30": {
+    "title": "Регистрация выдачи справки",
+    "pdf": "PDF/D30.pdf",
+    "master": "PNG/D30.png",
+    "reader": "VR/D30.png",
+    "preview": "Thumb/D30.png"
+  },
+  "D31": {
+    "title": "Квитанция о непринятии ФЭС",
+    "pdf": "PDF/D31.pdf",
+    "master": "PNG/D31.png",
+    "reader": "VR/D31.png",
+    "preview": "Thumb/D31.png"
+  },
+  "D32": {
+    "title": "Принятие вновь сформированного ФЭС",
+    "pdf": "PDF/D32.pdf",
+    "master": "PNG/D32.png",
+    "reader": "VR/D32.png",
+    "preview": "Thumb/D32.png"
+  },
+  "D33": {
+    "title": "Предложение по распоряжению Р-205",
+    "pdf": "PDF/D33.pdf",
+    "master": "PNG/D33.png",
+    "reader": "VR/D33.png",
+    "preview": "Thumb/D33.png"
+  },
+  "D34": {
+    "title": "Решение об отказе в операции",
+    "pdf": "PDF/D34.pdf",
+    "master": "PNG/D34.png",
+    "reader": "VR/D34.png",
+    "preview": "Thumb/D34.png"
+  },
+  "D35": {
+    "title": "ФЭС о случае отказа и квитанция",
+    "pdf": "PDF/D35.pdf",
+    "master": "PNG/D35.png",
+    "reader": "VR/D35.png",
+    "preview": "Thumb/D35.png"
+  },
+  "D36": {
+    "title": "Уведомление клиенту об отказе",
+    "pdf": "PDF/D36.pdf",
+    "master": "PNG/D36.png",
+    "reader": "VR/D36.png",
+    "preview": "Thumb/D36.png"
+  },
+  "D37": {
+    "title": "Рассмотрение дополнительных сведений",
+    "pdf": "PDF/D37.pdf",
+    "master": "PNG/D37.png",
+    "reader": "VR/D37.png",
+    "preview": "Thumb/D37.png"
+  },
+  "D38": {
+    "title": "Журнал распоряжения Р-205",
+    "pdf": "PDF/D38.pdf",
+    "master": "PNG/D38.png",
+    "reader": "VR/D38.png",
+    "preview": "Thumb/D38.png"
+  },
+  "D39": {
+    "title": "Первое сообщение клиента",
+    "pdf": "PDF/D39.pdf",
+    "master": "PNG/D39.png",
+    "reader": "VR/D39.png",
+    "preview": "Thumb/D39.png"
+  },
+  "D40": {
+    "title": "Запрос без приложенного согласия",
+    "pdf": "PDF/D40.pdf",
+    "master": "PNG/D40.png",
+    "reader": "VR/D40.png",
+    "preview": "Thumb/D40.png"
+  },
+  "D41": {
+    "title": "ФЭС о подозрительных действиях по новому распоряжению",
+    "pdf": "PDF/D41.pdf",
+    "master": "PNG/D41.png",
+    "reader": "VR/D41.png",
+    "preview": "Thumb/D41.png"
+  }
+}

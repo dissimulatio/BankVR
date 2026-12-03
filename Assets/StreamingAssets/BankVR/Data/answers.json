@@ -1,0 +1,621 @@
+{
+  "S01a-1": {
+    "expected": [
+      "2"
+    ],
+    "tolerance": 0,
+    "rule": "single",
+    "alternativeInputs": []
+  },
+  "S02a-1": {
+    "expected": [
+      "1",
+      "4"
+    ],
+    "tolerance": 0,
+    "rule": "multiple",
+    "alternativeInputs": []
+  },
+  "S02a-2": {
+    "expected": 5200000,
+    "tolerance": 0,
+    "rule": "number",
+    "alternativeInputs": [
+      "запятая или точка, пробелы в разрядах"
+    ]
+  },
+  "S02a-3": {
+    "expected": 4000000,
+    "tolerance": 0,
+    "rule": "number",
+    "alternativeInputs": [
+      "запятая или точка, пробелы в разрядах"
+    ]
+  },
+  "S02a-4": {
+    "expected": 76.92,
+    "tolerance": 0,
+    "rule": "number",
+    "alternativeInputs": [
+      "запятая или точка, пробелы в разрядах"
+    ]
+  },
+  "S02a-5": {
+    "expected": 113333.33,
+    "tolerance": 0,
+    "rule": "number",
+    "alternativeInputs": [
+      "запятая или точка, пробелы в разрядах"
+    ]
+  },
+  "S02a-6": {
+    "expected": 45.9,
+    "tolerance": 0,
+    "rule": "number",
+    "alternativeInputs": [
+      "запятая или точка, пробелы в разрядах"
+    ]
+  },
+  "S02a-7": {
+    "expected": [
+      "2",
+      "4"
+    ],
+    "tolerance": 0,
+    "rule": "multiple",
+    "alternativeInputs": []
+  },
+  "S02b-1": {
+    "expected": [
+      "3"
+    ],
+    "tolerance": 0,
+    "rule": "single",
+    "alternativeInputs": []
+  },
+  "S02b-2": {
+    "expected": [
+      "1"
+    ],
+    "tolerance": 0,
+    "rule": "single",
+    "alternativeInputs": []
+  },
+  "S03a-1": {
+    "expected": [
+      "2"
+    ],
+    "tolerance": 0,
+    "rule": "single",
+    "alternativeInputs": []
+  },
+  "S03a-2": {
+    "expected": [
+      "3"
+    ],
+    "tolerance": 0,
+    "rule": "single",
+    "alternativeInputs": []
+  },
+  "S03a-3": {
+    "expected": [
+      "1"
+    ],
+    "tolerance": 0,
+    "rule": "single",
+    "alternativeInputs": []
+  },
+  "S04a-1": {
+    "expected": [
+      "1",
+      "2",
+      "4",
+      "5"
+    ],
+    "tolerance": 0,
+    "rule": "multiple",
+    "alternativeInputs": []
+  },
+  "S05a-1": {
+    "expected": [
+      "2"
+    ],
+    "tolerance": 0,
+    "rule": "single",
+    "alternativeInputs": []
+  },
+  "S05a-2": {
+    "expected": [
+      "1"
+    ],
+    "tolerance": 0,
+    "rule": "single",
+    "alternativeInputs": []
+  },
+  "S05a-3": {
+    "expected": [
+      "3"
+    ],
+    "tolerance": 0,
+    "rule": "single",
+    "alternativeInputs": []
+  },
+  "S05a-4": {
+    "expected": [
+      "1"
+    ],
+    "tolerance": 0,
+    "rule": "single",
+    "alternativeInputs": []
+  },
+  "S05a-5": {
+    "expected": [
+      "2"
+    ],
+    "tolerance": 0,
+    "rule": "single",
+    "alternativeInputs": []
+  },
+  "S05a-6": {
+    "expected": 2600000,
+    "tolerance": 0,
+    "rule": "number",
+    "alternativeInputs": [
+      "запятая или точка, пробелы в разрядах"
+    ]
+  },
+  "S05a-7": {
+    "expected": 2600000,
+    "tolerance": 0,
+    "rule": "number",
+    "alternativeInputs": [
+      "запятая или точка, пробелы в разрядах"
+    ]
+  },
+  "S05a-8": {
+    "expected": [
+      "2"
+    ],
+    "tolerance": 0,
+    "rule": "single",
+    "alternativeInputs": []
+  },
+  "S06a-1": {
+    "expected": [
+      "1",
+      "2",
+      "3"
+    ],
+    "tolerance": 0,
+    "rule": "multiple",
+    "alternativeInputs": []
+  },
+  "S06b-1": {
+    "expected": 1400000,
+    "tolerance": 0,
+    "rule": "number",
+    "alternativeInputs": [
+      "запятая или точка, пробелы в разрядах"
+    ]
+  },
+  "S06b-2": {
+    "expected": [
+      "2"
+    ],
+    "tolerance": 0,
+    "rule": "single",
+    "alternativeInputs": []
+  },
+  "S06b-3": {
+    "expected": [
+      "1"
+    ],
+    "tolerance": 0,
+    "rule": "single",
+    "alternativeInputs": []
+  },
+  "S06b-4": {
+    "expected": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "tolerance": 0,
+    "rule": "multiple",
+    "alternativeInputs": []
+  },
+  "S06b-5": {
+    "expected": [
+      "3"
+    ],
+    "tolerance": 0,
+    "rule": "single",
+    "alternativeInputs": []
+  },
+  "S06c-1": {
+    "expected": [
+      "2"
+    ],
+    "tolerance": 0,
+    "rule": "single",
+    "alternativeInputs": []
+  },
+  "S07a-1": {
+    "expected": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "tolerance": 0,
+    "rule": "multiple",
+    "alternativeInputs": []
+  },
+  "S07a-2": {
+    "expected": [
+      "1",
+      "4",
+      "6"
+    ],
+    "tolerance": 0,
+    "rule": "multiple",
+    "alternativeInputs": []
+  },
+  "S07a-3": {
+    "expected": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "tolerance": 0,
+    "rule": "multiple",
+    "alternativeInputs": []
+  },
+  "S07a-4": {
+    "expected": [
+      "3"
+    ],
+    "tolerance": 0,
+    "rule": "single",
+    "alternativeInputs": []
+  },
+  "S07a-5": {
+    "expected": [
+      "1"
+    ],
+    "tolerance": 0,
+    "rule": "single",
+    "alternativeInputs": []
+  },
+  "S08a-1": {
+    "expected": [
+      "2"
+    ],
+    "tolerance": 0,
+    "rule": "single",
+    "alternativeInputs": []
+  },
+  "S08a-2": {
+    "expected": [
+      "2"
+    ],
+    "tolerance": 0,
+    "rule": "single",
+    "alternativeInputs": []
+  },
+  "S08a-3": {
+    "expected": [
+      "3"
+    ],
+    "tolerance": 0,
+    "rule": "single",
+    "alternativeInputs": []
+  },
+  "S08a-4": {
+    "expected": [
+      "1",
+      "2",
+      "3"
+    ],
+    "tolerance": 0,
+    "rule": "multiple",
+    "alternativeInputs": []
+  },
+  "S08a-5": {
+    "expected": [
+      "2",
+      "4",
+      "6",
+      "7",
+      "1",
+      "3",
+      "5"
+    ],
+    "tolerance": 0,
+    "rule": "order",
+    "alternativeInputs": []
+  },
+  "S08b-1": {
+    "expected": [
+      "3"
+    ],
+    "tolerance": 0,
+    "rule": "single",
+    "alternativeInputs": []
+  },
+  "S09a-1": {
+    "expected": [
+      "1",
+      "2",
+      "3"
+    ],
+    "tolerance": 0,
+    "rule": "multiple",
+    "alternativeInputs": []
+  },
+  "S09b-1": {
+    "expected": [
+      "1",
+      "2"
+    ],
+    "tolerance": 0,
+    "rule": "multiple",
+    "alternativeInputs": []
+  },
+  "S09b-2": {
+    "expected": [
+      "2"
+    ],
+    "tolerance": 0,
+    "rule": "single",
+    "alternativeInputs": []
+  },
+  "S10a-1": {
+    "expected": [
+      "1",
+      "2",
+      "3"
+    ],
+    "tolerance": 0,
+    "rule": "multiple",
+    "alternativeInputs": []
+  },
+  "S10a-2": {
+    "expected": [
+      "2"
+    ],
+    "tolerance": 0,
+    "rule": "single",
+    "alternativeInputs": []
+  },
+  "S11a-1": {
+    "expected": [
+      "2"
+    ],
+    "tolerance": 0,
+    "rule": "single",
+    "alternativeInputs": []
+  },
+  "S12a-1": {
+    "expected": [
+      "2",
+      "1",
+      "5",
+      "3",
+      "4",
+      "6"
+    ],
+    "tolerance": 0,
+    "rule": "order",
+    "alternativeInputs": []
+  },
+  "S12a-2": {
+    "expected": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "tolerance": 0,
+    "rule": "multiple",
+    "alternativeInputs": []
+  },
+  "S12a-3": {
+    "expected": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "tolerance": 0,
+    "rule": "multiple",
+    "alternativeInputs": []
+  },
+  "X01a-1": {
+    "expected": [
+      "1"
+    ],
+    "tolerance": 0,
+    "rule": "single",
+    "alternativeInputs": []
+  },
+  "X01b-1": {
+    "expected": [
+      "2"
+    ],
+    "tolerance": 0,
+    "rule": "single",
+    "alternativeInputs": []
+  },
+  "X01b-2": {
+    "expected": 2600000,
+    "tolerance": 0,
+    "rule": "number",
+    "alternativeInputs": [
+      "запятая или точка, пробелы в разрядах"
+    ]
+  },
+  "X01c-1": {
+    "expected": [
+      "1"
+    ],
+    "tolerance": 0,
+    "rule": "single",
+    "alternativeInputs": []
+  },
+  "X01c-2": {
+    "expected": [
+      "1",
+      "2",
+      "3"
+    ],
+    "tolerance": 0,
+    "rule": "multiple",
+    "alternativeInputs": []
+  },
+  "X01d-1": {
+    "expected": [
+      "2"
+    ],
+    "tolerance": 0,
+    "rule": "single",
+    "alternativeInputs": []
+  },
+  "V01a-1": {
+    "expected": [
+      "2"
+    ],
+    "tolerance": 0,
+    "rule": "single",
+    "alternativeInputs": []
+  },
+  "V01a-2": {
+    "expected": [
+      "1"
+    ],
+    "tolerance": 0,
+    "rule": "single",
+    "alternativeInputs": []
+  },
+  "V02a-1": {
+    "expected": [
+      "3"
+    ],
+    "tolerance": 0,
+    "rule": "single",
+    "alternativeInputs": []
+  },
+  "S06b-6": {
+    "expected": [
+      "2"
+    ],
+    "tolerance": 0,
+    "rule": "single",
+    "alternativeInputs": []
+  },
+  "S06b-7": {
+    "expected": [
+      "3"
+    ],
+    "tolerance": 0,
+    "rule": "single",
+    "alternativeInputs": []
+  },
+  "S06b-8": {
+    "expected": [
+      "5"
+    ],
+    "tolerance": 0,
+    "rule": "single",
+    "alternativeInputs": []
+  },
+  "S06b-9": {
+    "expected": [
+      "4"
+    ],
+    "tolerance": 0,
+    "rule": "single",
+    "alternativeInputs": []
+  },
+  "S06b-10": {
+    "expected": [
+      "1"
+    ],
+    "tolerance": 0,
+    "rule": "single",
+    "alternativeInputs": []
+  },
+  "S06b-11": {
+    "expected": [
+      "1"
+    ],
+    "tolerance": 0,
+    "rule": "single",
+    "alternativeInputs": []
+  },
+  "S06b-12": {
+    "expected": [
+      "2"
+    ],
+    "tolerance": 0,
+    "rule": "single",
+    "alternativeInputs": []
+  },
+  "S06b-13": {
+    "expected": [
+      "3"
+    ],
+    "tolerance": 0,
+    "rule": "single",
+    "alternativeInputs": []
+  },
+  "S06b-14": {
+    "expected": [
+      "4"
+    ],
+    "tolerance": 0,
+    "rule": "single",
+    "alternativeInputs": []
+  },
+  "X01c-3": {
+    "expected": [
+      "2"
+    ],
+    "tolerance": 0,
+    "rule": "single",
+    "alternativeInputs": []
+  },
+  "S08a-6": {
+    "expected": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "tolerance": 0,
+    "rule": "multiple",
+    "alternativeInputs": []
+  },
+  "S08a-7": {
+    "expected": [
+      "1",
+      "2",
+      "3"
+    ],
+    "tolerance": 0,
+    "rule": "multiple",
+    "alternativeInputs": []
+  },
+  "S08a-8": {
+    "expected": [
+      "1"
+    ],
+    "tolerance": 0,
+    "rule": "single",
+    "alternativeInputs": []
+  }
+}

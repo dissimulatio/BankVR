@@ -1,0 +1,90 @@
+{
+  "scope": "demo",
+  "independent": true,
+  "durationMinutes": 12,
+  "steps": [
+    {
+      "partId": "S02a",
+      "minutes": 3,
+      "preload": [
+        "D01",
+        "D23",
+        "D02",
+        "D03",
+        "D04",
+        "D05",
+        "D06"
+      ],
+      "instruction": "Выделить приход и расход, рассчитать долю.",
+      "enabledFields": [
+        "S02a-1",
+        "S02a-4"
+      ]
+    },
+    {
+      "partId": "S05a",
+      "minutes": 3,
+      "preload": [
+        "D02",
+        "D03",
+        "D04",
+        "D39",
+        "D07",
+        "D08",
+        "D09",
+        "D10",
+        "D11"
+      ],
+      "instruction": "Сопоставить договор и расписку.",
+      "enabledFields": [
+        "S05a-1",
+        "S05a-4"
+      ]
+    },
+    {
+      "partId": "S07a",
+      "minutes": 2,
+      "preload": [
+        "D02",
+        "D07",
+        "D08",
+        "D11",
+        "D13",
+        "D27"
+      ],
+      "instruction": "Выбрать мотивы внутреннего сообщения.",
+      "enabledFields": [
+        "S07a-3"
+      ]
+    },
+    {
+      "partId": "S08b",
+      "minutes": 2,
+      "preload": [
+        "D14",
+        "D15",
+        "D16",
+        "D17"
+      ],
+      "instruction": "Открыть и зарегистрировать квитанцию.",
+      "enabledFields": [
+        "S08b-1"
+      ]
+    },
+    {
+      "partId": "S11a",
+      "minutes": 2,
+      "preload": [
+        "D20",
+        "D21",
+        "D30"
+      ],
+      "instruction": "Ответить клиенту, открыть демонстрационный отчёт.",
+      "enabledFields": [
+        "S11a-1"
+      ]
+    }
+  ],
+  "finish": "demo.report",
+  "persistence": "отдельный сеанс. При переходе открывать только учебное состояние этого шага."
+}

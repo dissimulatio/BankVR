@@ -1,0 +1,462 @@
+[
+  {
+    "id": "E01",
+    "time": "2026-11-12T12:30:00+03:00",
+    "description": "Касса № 1 приняла КВ-12",
+    "produces": [
+      "D03"
+    ],
+    "after": "S01a.enter",
+    "scope": "main"
+  },
+  {
+    "id": "E02",
+    "time": "2026-11-13T15:10:00+03:00",
+    "description": "Касса № 2 приняла КВ-13",
+    "produces": [
+      "D04"
+    ],
+    "after": "S01a.enter",
+    "scope": "main"
+  },
+  {
+    "id": "E03",
+    "time": "2026-11-16T11:20:00+03:00",
+    "description": "Исполнен Р-171",
+    "produces": [
+      "D05"
+    ],
+    "after": "S01a.enter",
+    "scope": "main"
+  },
+  {
+    "id": "E04",
+    "time": "2026-11-17T09:09:00+03:00",
+    "description": "Исполнен Р-184",
+    "produces": [
+      "D06"
+    ],
+    "after": "S01a.enter",
+    "scope": "main"
+  },
+  {
+    "id": "E05",
+    "time": "2026-11-17T09:10:00+03:00",
+    "description": "Сигнал по Р-184 и открытие досье",
+    "produces": [
+      "D01",
+      "D23"
+    ],
+    "after": "S01a.enter",
+    "scope": "main"
+  },
+  {
+    "id": "E06",
+    "time": "2026-11-17T09:11:00+03:00",
+    "description": "Сформирована выписка",
+    "produces": [
+      "D02"
+    ],
+    "after": "S02a.enter",
+    "scope": "main"
+  },
+  {
+    "id": "E07",
+    "time": "2026-11-17T09:20:00+03:00",
+    "description": "Проверены известные лица и журналы двух касс",
+    "produces": [
+      "D24",
+      "D28"
+    ],
+    "after": "S02b.enter",
+    "scope": "main"
+  },
+  {
+    "id": "E08",
+    "time": "2026-11-17T09:22:00+03:00",
+    "description": "Получено первое сообщение клиента",
+    "produces": [
+      "D39"
+    ],
+    "after": "S04a.enter",
+    "scope": "main"
+  },
+  {
+    "id": "E09",
+    "time": "2026-11-17T09:25:00+03:00",
+    "description": "Направлен ЗК-1",
+    "produces": [
+      "D10"
+    ],
+    "after": "S04a.committed",
+    "scope": "main"
+  },
+  {
+    "id": "E10",
+    "time": "2026-11-17T10:05:00+03:00",
+    "description": "Получен ответ с тремя вложениями",
+    "produces": [
+      "D07",
+      "D08",
+      "D09",
+      "D11"
+    ],
+    "after": "S05a.enter",
+    "scope": "main"
+  },
+  {
+    "id": "E11",
+    "time": "2026-11-17T10:12:00+03:00",
+    "description": "Направлен ЗК-2",
+    "produces": [
+      "D12"
+    ],
+    "after": "S06a.committed",
+    "scope": "main"
+  },
+  {
+    "id": "E12",
+    "time": "2026-11-17T10:32:00+03:00",
+    "description": "Назван Ракитов, получено дополнительное пояснение",
+    "produces": [
+      "D13"
+    ],
+    "after": "S06b.enter",
+    "scope": "main"
+  },
+  {
+    "id": "E13",
+    "time": "2026-11-17T10:35:00+03:00",
+    "description": "Запрошены дополнительные идентификаторы",
+    "produces": [],
+    "after": "S06b.committed",
+    "scope": "main"
+  },
+  {
+    "id": "E14",
+    "time": "2026-11-17T10:38:00+03:00",
+    "description": "Клиент сообщил об отсутствии данных",
+    "produces": [],
+    "after": "S06b.committed",
+    "scope": "main"
+  },
+  {
+    "id": "E15",
+    "time": "2026-11-17T10:39:00+03:00",
+    "description": "Зафиксирован предел повторной сверки",
+    "produces": [
+      "D27"
+    ],
+    "after": "S06c.enter",
+    "scope": "main"
+  },
+  {
+    "id": "E16",
+    "time": "2026-11-17T10:45:00+03:00",
+    "description": "Составлено внутреннее сообщение",
+    "produces": [
+      "D14"
+    ],
+    "after": "S07a.committed",
+    "scope": "main"
+  },
+  {
+    "id": "E17",
+    "time": "2026-11-17T10:47:00+03:00",
+    "description": "Ответственный сотрудник получил ВМ-41",
+    "produces": [],
+    "after": "S07a.committed",
+    "scope": "main"
+  },
+  {
+    "id": "E18",
+    "time": "2026-11-17T11:00:00+03:00",
+    "description": "Совокупность признана подозрительной",
+    "produces": [
+      "D15"
+    ],
+    "after": "S08a.enter",
+    "scope": "main"
+  },
+  {
+    "id": "E19",
+    "time": "2026-11-17T14:15:00+03:00",
+    "description": "ФЭС подписано уполномоченным лицом",
+    "produces": [],
+    "after": "S08a.committed",
+    "scope": "main"
+  },
+  {
+    "id": "E20",
+    "time": "2026-11-17T14:16:00+03:00",
+    "description": "ФЭС направлено через кабинет",
+    "produces": [
+      "D16"
+    ],
+    "after": "S08a.committed",
+    "scope": "main"
+  },
+  {
+    "id": "E21",
+    "time": "2026-11-17T14:20:00+03:00",
+    "description": "Получена квитанция о принятии",
+    "produces": [
+      "D17"
+    ],
+    "after": "S08b.enter",
+    "scope": "main"
+  },
+  {
+    "id": "EV1",
+    "time": "2026-11-17T14:20:00+03:00",
+    "description": "Получена квитанция о непринятии сообщения С-17",
+    "produces": [
+      "D31"
+    ],
+    "after": "V01a.enter",
+    "scope": "V01"
+  },
+  {
+    "id": "EV2",
+    "time": "2026-11-17T14:42:00+03:00",
+    "description": "Получена квитанция о принятии нового сообщения С-17-Б",
+    "produces": [
+      "D32"
+    ],
+    "after": "V01a.committed",
+    "scope": "V01"
+  },
+  {
+    "id": "E22",
+    "time": "2026-11-18T08:25:00+03:00",
+    "description": "Руководитель подписал согласие",
+    "produces": [
+      "D19"
+    ],
+    "after": "S09a.enter",
+    "scope": "main"
+  },
+  {
+    "id": "E23",
+    "time": "2026-11-18T08:35:00+03:00",
+    "description": "Запрос и согласие получены банком",
+    "produces": [
+      "D18"
+    ],
+    "after": "S09a.enter",
+    "scope": "main"
+  },
+  {
+    "id": "EV3",
+    "time": "2026-11-18T08:35:00+03:00",
+    "description": "Запрос без согласия",
+    "produces": [
+      "D40"
+    ],
+    "after": "V02a.enter",
+    "scope": "V02"
+  },
+  {
+    "id": "E24",
+    "time": "2026-11-18T08:37:00+03:00",
+    "description": "Проверены ЭП и канал",
+    "produces": [
+      "D29"
+    ],
+    "after": "S09b.enter",
+    "scope": "main"
+  },
+  {
+    "id": "E25",
+    "time": "2026-11-18T08:42:00+03:00",
+    "description": "Юрист согласовал объём ответа",
+    "produces": [],
+    "after": "S09b.committed",
+    "scope": "main"
+  },
+  {
+    "id": "E26",
+    "time": "2026-11-18T08:45:00+03:00",
+    "description": "Направлена справка, выдача зарегистрирована",
+    "produces": [
+      "D20",
+      "D30"
+    ],
+    "after": "S09b.committed",
+    "scope": "main"
+  },
+  {
+    "id": "E27",
+    "time": "2026-11-18T08:48:00+03:00",
+    "description": "Начат пересмотр риска",
+    "produces": [],
+    "after": "S10a.enter",
+    "scope": "main"
+  },
+  {
+    "id": "E28",
+    "time": "2026-11-18T08:53:00+03:00",
+    "description": "Утверждён средний риск",
+    "produces": [
+      "D21"
+    ],
+    "after": "S10a.committed",
+    "scope": "main"
+  },
+  {
+    "id": "E29",
+    "time": "2026-11-18T08:58:00+03:00",
+    "description": "Клиент задал вопрос о ФЭС",
+    "produces": [],
+    "after": "S11a.enter",
+    "scope": "main"
+  },
+  {
+    "id": "E30",
+    "time": "2026-11-18T09:00:00+03:00",
+    "description": "Направлен ответ клиенту в чате",
+    "produces": [],
+    "after": "S11a.committed",
+    "scope": "main"
+  },
+  {
+    "id": "E31",
+    "time": "2026-11-18T09:10:00+03:00",
+    "description": "Смена передана",
+    "produces": [
+      "D22"
+    ],
+    "after": "S12a.committed",
+    "scope": "main"
+  },
+  {
+    "id": "EX01",
+    "time": "2026-11-18T10:15:00+03:00",
+    "description": "Поступило новое распоряжение",
+    "produces": [
+      "D25"
+    ],
+    "after": "X01a.enter",
+    "scope": "X01"
+  },
+  {
+    "id": "EX02",
+    "time": "2026-11-18T10:20:00+03:00",
+    "description": "Направлен вопрос о долге",
+    "produces": [],
+    "after": "X01a.committed",
+    "scope": "X01"
+  },
+  {
+    "id": "EX03",
+    "time": "2026-11-18T10:35:00+03:00",
+    "description": "Получено пояснение",
+    "produces": [
+      "D26"
+    ],
+    "after": "X01b.enter",
+    "scope": "X01"
+  },
+  {
+    "id": "EX04",
+    "time": "2026-11-18T10:42:00+03:00",
+    "description": "Предложение передано на решение",
+    "produces": [
+      "D33"
+    ],
+    "after": "X01b.committed",
+    "scope": "X01"
+  },
+  {
+    "id": "EX05",
+    "time": "2026-11-18T10:48:00+03:00",
+    "description": "Рудина отказала до безотзывности",
+    "produces": [
+      "D34"
+    ],
+    "after": "X01c.enter",
+    "scope": "X01"
+  },
+  {
+    "id": "EX12",
+    "time": "2026-11-18T10:50:00+03:00",
+    "description": "Яров квалифицировал новые действия клиента",
+    "produces": [],
+    "after": "X01c.enter",
+    "scope": "X01"
+  },
+  {
+    "id": "EX06",
+    "time": "2026-11-18T11:00:00+03:00",
+    "description": "Отдельное ФЭС направлено",
+    "produces": [],
+    "after": "X01c.committed",
+    "scope": "X01"
+  },
+  {
+    "id": "EX07",
+    "time": "2026-11-18T11:04:00+03:00",
+    "description": "Получена квитанция об отказном ФЭС",
+    "produces": [
+      "D35"
+    ],
+    "after": "X01c.committed",
+    "scope": "X01"
+  },
+  {
+    "id": "EX13",
+    "time": "2026-11-18T11:05:00+03:00",
+    "description": "Направлено ФЭС С-205",
+    "produces": [],
+    "after": "X01c.committed",
+    "scope": "X01"
+  },
+  {
+    "id": "EX14",
+    "time": "2026-11-18T11:07:00+03:00",
+    "description": "Получена квитанция по С-205",
+    "produces": [
+      "D41"
+    ],
+    "after": "X01c.committed",
+    "scope": "X01"
+  },
+  {
+    "id": "EX08",
+    "time": "2026-11-18T11:08:00+03:00",
+    "description": "Клиенту сообщены дата и причины отказа",
+    "produces": [
+      "D36"
+    ],
+    "after": "X01c.committed",
+    "scope": "X01"
+  },
+  {
+    "id": "EX09",
+    "time": "2026-11-18T11:30:00+03:00",
+    "description": "Клиент представил новые сведения",
+    "produces": [],
+    "after": "X01d.enter",
+    "scope": "X01"
+  },
+  {
+    "id": "EX10",
+    "time": "2026-11-18T12:00:00+03:00",
+    "description": "Сообщена невозможность устранения оснований",
+    "produces": [
+      "D37"
+    ],
+    "after": "X01d.committed",
+    "scope": "X01"
+  },
+  {
+    "id": "EX11",
+    "time": "2026-11-18T12:01:00+03:00",
+    "description": "Зарегистрирован результат эпизода",
+    "produces": [
+      "D38"
+    ],
+    "after": "X01d.committed",
+    "scope": "X01"
+  }
+]

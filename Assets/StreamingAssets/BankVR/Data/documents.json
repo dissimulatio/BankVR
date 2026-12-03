@@ -1,0 +1,896 @@
+{
+  "D01": {
+    "id": "D01",
+    "title": "Анкета физического лица",
+    "category": "Банковский документ",
+    "receivedOrCreated": "2026-11-17T09:10:00+03:00",
+    "event": "E05",
+    "visibleAfter": "S01a.enter",
+    "scope": "main",
+    "assets": {
+      "pdf": "PDF/D01.pdf",
+      "master": "PNG/D01.png",
+      "reader": "VR/D01.png",
+      "preview": "Thumb/D01.png"
+    },
+    "cropBoxMasterPx": [
+      160,
+      155,
+      1941,
+      2865
+    ],
+    "annex": {
+      "requires": "",
+      "text": "Сокращённая выписка из полного идентификационного досье.",
+      "law": "profile"
+    }
+  },
+  "D02": {
+    "id": "D02",
+    "title": "Выписка по текущему счёту",
+    "category": "Банковский документ",
+    "receivedOrCreated": "2026-11-17T09:11:00+03:00",
+    "event": "E06",
+    "visibleAfter": "S02a.enter",
+    "scope": "main",
+    "assets": {
+      "pdf": "PDF/D02.pdf",
+      "master": "PNG/D02.png",
+      "reader": "VR/D02.png",
+      "preview": "Thumb/D02.png"
+    },
+    "cropBoxMasterPx": [
+      160,
+      156,
+      1941,
+      2865
+    ]
+  },
+  "D03": {
+    "id": "D03",
+    "title": "Приходный кассовый документ",
+    "category": "Банковский документ",
+    "receivedOrCreated": "2026-11-12T12:30:00+03:00",
+    "event": "E01",
+    "visibleAfter": "S02a.enter",
+    "scope": "main",
+    "assets": {
+      "pdf": "PDF/D03.pdf",
+      "master": "PNG/D03.png",
+      "reader": "VR/D03.png",
+      "preview": "Thumb/D03.png"
+    },
+    "cropBoxMasterPx": [
+      160,
+      155,
+      1942,
+      2866
+    ]
+  },
+  "D04": {
+    "id": "D04",
+    "title": "Приходный кассовый документ",
+    "category": "Банковский документ",
+    "receivedOrCreated": "2026-11-13T15:10:00+03:00",
+    "event": "E02",
+    "visibleAfter": "S02a.enter",
+    "scope": "main",
+    "assets": {
+      "pdf": "PDF/D04.pdf",
+      "master": "PNG/D04.png",
+      "reader": "VR/D04.png",
+      "preview": "Thumb/D04.png"
+    },
+    "cropBoxMasterPx": [
+      160,
+      155,
+      1943,
+      2865
+    ]
+  },
+  "D05": {
+    "id": "D05",
+    "title": "Подтверждение трансграничного перевода",
+    "category": "Банковский документ",
+    "receivedOrCreated": "2026-11-16T11:20:00+03:00",
+    "event": "E03",
+    "visibleAfter": "S02a.enter",
+    "scope": "main",
+    "assets": {
+      "pdf": "PDF/D05.pdf",
+      "master": "PNG/D05.png",
+      "reader": "VR/D05.png",
+      "preview": "Thumb/D05.png"
+    },
+    "cropBoxMasterPx": [
+      160,
+      157,
+      1942,
+      2866
+    ]
+  },
+  "D06": {
+    "id": "D06",
+    "title": "Подтверждение трансграничного перевода",
+    "category": "Банковский документ",
+    "receivedOrCreated": "2026-11-17T09:09:00+03:00",
+    "event": "E04",
+    "visibleAfter": "S02a.enter",
+    "scope": "main",
+    "assets": {
+      "pdf": "PDF/D06.pdf",
+      "master": "PNG/D06.png",
+      "reader": "VR/D06.png",
+      "preview": "Thumb/D06.png"
+    },
+    "cropBoxMasterPx": [
+      160,
+      157,
+      1942,
+      2866
+    ]
+  },
+  "D07": {
+    "id": "D07",
+    "title": "Договор купли-продажи автомобиля",
+    "category": "Клиентский документ",
+    "receivedOrCreated": "2026-11-17T10:05:00+03:00",
+    "event": "E10",
+    "visibleAfter": "S05a.enter",
+    "scope": "main",
+    "assets": {
+      "pdf": "PDF/D07.pdf",
+      "master": "PNG/D07.png",
+      "reader": "VR/D07.png",
+      "preview": "Thumb/D07.png"
+    },
+    "cropBoxMasterPx": [
+      180,
+      154,
+      1942,
+      2865
+    ]
+  },
+  "D08": {
+    "id": "D08",
+    "title": "Расписка в получении денежных средств",
+    "category": "Клиентский документ",
+    "receivedOrCreated": "2026-11-17T10:05:00+03:00",
+    "event": "E10",
+    "visibleAfter": "S05a.enter",
+    "scope": "main",
+    "assets": {
+      "pdf": "PDF/D08.pdf",
+      "master": "PNG/D08.png",
+      "reader": "VR/D08.png",
+      "preview": "Thumb/D08.png"
+    },
+    "cropBoxMasterPx": [
+      177,
+      157,
+      1942,
+      2866
+    ]
+  },
+  "D09": {
+    "id": "D09",
+    "title": "Справка о доходе работника",
+    "category": "Клиентский документ",
+    "receivedOrCreated": "2026-11-17T10:05:00+03:00",
+    "event": "E10",
+    "visibleAfter": "S05a.enter",
+    "scope": "main",
+    "assets": {
+      "pdf": "PDF/D09.pdf",
+      "master": "PNG/D09.png",
+      "reader": "VR/D09.png",
+      "preview": "Thumb/D09.png"
+    },
+    "cropBoxMasterPx": [
+      180,
+      154,
+      1942,
+      2866
+    ]
+  },
+  "D10": {
+    "id": "D10",
+    "title": "Запрос документов и пояснений",
+    "category": "Переписка",
+    "receivedOrCreated": "2026-11-17T09:25:00+03:00",
+    "event": "E09",
+    "visibleAfter": "S05a.enter",
+    "scope": "main",
+    "assets": {
+      "pdf": "PDF/D10.pdf",
+      "master": "PNG/D10.png",
+      "reader": "VR/D10.png",
+      "preview": "Thumb/D10.png"
+    },
+    "cropBoxMasterPx": [
+      180,
+      155,
+      1942,
+      2866
+    ]
+  },
+  "D11": {
+    "id": "D11",
+    "title": "Ответ на запрос банка",
+    "category": "Переписка",
+    "receivedOrCreated": "2026-11-17T10:05:00+03:00",
+    "event": "E10",
+    "visibleAfter": "S05a.enter",
+    "scope": "main",
+    "assets": {
+      "pdf": "PDF/D11.pdf",
+      "master": "PNG/D11.png",
+      "reader": "VR/D11.png",
+      "preview": "Thumb/D11.png"
+    },
+    "cropBoxMasterPx": [
+      180,
+      154,
+      1941,
+      2865
+    ]
+  },
+  "D12": {
+    "id": "D12",
+    "title": "Дополнительный запрос",
+    "category": "Переписка",
+    "receivedOrCreated": "2026-11-17T10:12:00+03:00",
+    "event": "E11",
+    "visibleAfter": "S06b.enter",
+    "scope": "main",
+    "assets": {
+      "pdf": "PDF/D12.pdf",
+      "master": "PNG/D12.png",
+      "reader": "VR/D12.png",
+      "preview": "Thumb/D12.png"
+    },
+    "cropBoxMasterPx": [
+      178,
+      155,
+      1941,
+      2865
+    ]
+  },
+  "D13": {
+    "id": "D13",
+    "title": "Дополнительное пояснение клиента",
+    "category": "Переписка",
+    "receivedOrCreated": "2026-11-17T10:32:00+03:00",
+    "event": "E12",
+    "visibleAfter": "S06b.enter",
+    "scope": "main",
+    "assets": {
+      "pdf": "PDF/D13.pdf",
+      "master": "PNG/D13.png",
+      "reader": "VR/D13.png",
+      "preview": "Thumb/D13.png"
+    },
+    "cropBoxMasterPx": [
+      180,
+      157,
+      1942,
+      2866
+    ]
+  },
+  "D14": {
+    "id": "D14",
+    "title": "Внутреннее сообщение о необычных операциях",
+    "category": "Банковский документ",
+    "receivedOrCreated": "2026-11-17T10:45:00+03:00",
+    "event": "E16",
+    "visibleAfter": "S08a.enter",
+    "scope": "main",
+    "assets": {
+      "pdf": "PDF/D14.pdf",
+      "master": "PNG/D14.png",
+      "reader": "VR/D14.png",
+      "preview": "Thumb/D14.png"
+    },
+    "cropBoxMasterPx": [
+      160,
+      154,
+      1943,
+      2865
+    ],
+    "annex": {
+      "requires": "D15",
+      "text": "РЕШ-41 от 17 ноября, 11:00. Ответственный сотрудник признал совокупность операций подозрительной. Решение и учебная подпись доступны в D15.",
+      "law": "internal"
+    }
+  },
+  "D15": {
+    "id": "D15",
+    "title": "Решение ответственного сотрудника",
+    "category": "Банковский документ",
+    "receivedOrCreated": "2026-11-17T11:00:00+03:00",
+    "event": "E18",
+    "visibleAfter": "S08a.enter",
+    "scope": "main",
+    "assets": {
+      "pdf": "PDF/D15.pdf",
+      "master": "PNG/D15.png",
+      "reader": "VR/D15.png",
+      "preview": "Thumb/D15.png"
+    },
+    "cropBoxMasterPx": [
+      160,
+      157,
+      1942,
+      2866
+    ],
+    "annex": {
+      "requires": "",
+      "text": "Исполненные Р-171 и Р-184 сохраняют статус исполнения. Специальные основания приостановления проверяются отдельно.",
+      "law": "suspend"
+    }
+  },
+  "D16": {
+    "id": "D16",
+    "title": "Формализованное электронное сообщение",
+    "category": "Банковский документ",
+    "receivedOrCreated": "2026-11-17T14:16:00+03:00",
+    "event": "E20",
+    "visibleAfter": "S08b.enter",
+    "scope": "main",
+    "assets": {
+      "pdf": "PDF/D16.pdf",
+      "master": "PNG/D16.png",
+      "reader": "VR/D16.png",
+      "preview": "Thumb/D16.png"
+    },
+    "cropBoxMasterPx": [
+      160,
+      154,
+      1942,
+      2866
+    ]
+  },
+  "D17": {
+    "id": "D17",
+    "title": "Квитанция о принятии ФЭС",
+    "category": "Банковский документ",
+    "receivedOrCreated": "2026-11-17T14:20:00+03:00",
+    "event": "E21",
+    "visibleAfter": "S08b.enter",
+    "scope": "main",
+    "assets": {
+      "pdf": "PDF/D17.pdf",
+      "master": "PNG/D17.png",
+      "reader": "VR/D17.png",
+      "preview": "Thumb/D17.png"
+    },
+    "cropBoxMasterPx": [
+      160,
+      156,
+      1942,
+      2865
+    ]
+  },
+  "D18": {
+    "id": "D18",
+    "title": "Запрос о выдаче справки по счёту",
+    "category": "Следственный орган",
+    "receivedOrCreated": "2026-11-18T08:35:00+03:00",
+    "event": "E23",
+    "visibleAfter": "S09a.enter",
+    "scope": "main",
+    "assets": {
+      "pdf": "PDF/D18.pdf",
+      "master": "PNG/D18.png",
+      "reader": "VR/D18.png",
+      "preview": "Thumb/D18.png"
+    },
+    "cropBoxMasterPx": [
+      180,
+      156,
+      1942,
+      2866
+    ]
+  },
+  "D19": {
+    "id": "D19",
+    "title": "Согласие руководителя следственного органа",
+    "category": "Следственный орган",
+    "receivedOrCreated": "2026-11-18T08:25:00+03:00",
+    "event": "E22",
+    "visibleAfter": "S09a.enter",
+    "scope": "main",
+    "assets": {
+      "pdf": "PDF/D19.pdf",
+      "master": "PNG/D19.png",
+      "reader": "VR/D19.png",
+      "preview": "Thumb/D19.png"
+    },
+    "cropBoxMasterPx": [
+      180,
+      156,
+      1942,
+      2866
+    ],
+    "createdAt": "2026-11-18T08:25:00+03:00",
+    "receivedAt": "2026-11-18T08:35:00+03:00",
+    "receivedEvent": "E23"
+  },
+  "D20": {
+    "id": "D20",
+    "title": "Ответ банка и справка об исполнении перевода",
+    "category": "Банковский документ",
+    "receivedOrCreated": "2026-11-18T08:45:00+03:00",
+    "event": "E26",
+    "visibleAfter": "S10a.enter",
+    "scope": "main",
+    "assets": {
+      "pdf": "PDF/D20.pdf",
+      "master": "PNG/D20.png",
+      "reader": "VR/D20.png",
+      "preview": "Thumb/D20.png"
+    },
+    "cropBoxMasterPx": [
+      179,
+      154,
+      1942,
+      2866
+    ]
+  },
+  "D21": {
+    "id": "D21",
+    "title": "Решение о пересмотре уровня риска",
+    "category": "Банковский документ",
+    "receivedOrCreated": "2026-11-18T08:53:00+03:00",
+    "event": "E28",
+    "visibleAfter": "S11a.enter",
+    "scope": "main",
+    "assets": {
+      "pdf": "PDF/D21.pdf",
+      "master": "PNG/D21.png",
+      "reader": "VR/D21.png",
+      "preview": "Thumb/D21.png"
+    },
+    "cropBoxMasterPx": [
+      160,
+      157,
+      1941,
+      2865
+    ]
+  },
+  "D22": {
+    "id": "D22",
+    "title": "Заключение по итогам смены",
+    "category": "Банковский документ",
+    "receivedOrCreated": "2026-11-18T09:10:00+03:00",
+    "event": "E31",
+    "visibleAfter": "main.report",
+    "scope": "main",
+    "assets": {
+      "pdf": "PDF/D22.pdf",
+      "master": "PNG/D22.png",
+      "reader": "VR/D22.png",
+      "preview": "Thumb/D22.png"
+    },
+    "cropBoxMasterPx": [
+      178,
+      156,
+      1941,
+      2865
+    ],
+    "annex": {
+      "requires": "",
+      "text": "При передаче материалов на хранение учитывается дата прекращения отношений с клиентом.",
+      "law": "retention"
+    }
+  },
+  "D23": {
+    "id": "D23",
+    "title": "История обычных операций",
+    "category": "Банковский документ",
+    "receivedOrCreated": "2026-11-17T09:10:00+03:00",
+    "event": "E05",
+    "visibleAfter": "S01a.enter",
+    "scope": "main",
+    "assets": {
+      "pdf": "PDF/D23.pdf",
+      "master": "PNG/D23.png",
+      "reader": "VR/D23.png",
+      "preview": "Thumb/D23.png"
+    },
+    "cropBoxMasterPx": [
+      160,
+      154,
+      1942,
+      2866
+    ]
+  },
+  "D24": {
+    "id": "D24",
+    "title": "Служебная сверка по делу",
+    "category": "Банковский документ",
+    "receivedOrCreated": "2026-11-17T09:20:00+03:00",
+    "event": "E07",
+    "visibleAfter": "S03a.enter",
+    "scope": "main",
+    "assets": {
+      "pdf": "PDF/D24.pdf",
+      "master": "PNG/D24.png",
+      "reader": "VR/D24.png",
+      "preview": "Thumb/D24.png"
+    },
+    "cropBoxMasterPx": [
+      160,
+      154,
+      1943,
+      2865
+    ]
+  },
+  "D25": {
+    "id": "D25",
+    "title": "Новое платёжное распоряжение",
+    "category": "Банковский документ",
+    "receivedOrCreated": "2026-11-18T10:15:00+03:00",
+    "event": "EX01",
+    "visibleAfter": "X01a.enter",
+    "scope": "X01",
+    "assets": {
+      "pdf": "PDF/D25.pdf",
+      "master": "PNG/D25.png",
+      "reader": "VR/D25.png",
+      "preview": "Thumb/D25.png"
+    },
+    "cropBoxMasterPx": [
+      160,
+      156,
+      1942,
+      2866
+    ]
+  },
+  "D26": {
+    "id": "D26",
+    "title": "Пояснение к новому распоряжению",
+    "category": "Переписка",
+    "receivedOrCreated": "2026-11-18T10:35:00+03:00",
+    "event": "EX03",
+    "visibleAfter": "X01b.enter",
+    "scope": "X01",
+    "assets": {
+      "pdf": "PDF/D26.pdf",
+      "master": "PNG/D26.png",
+      "reader": "VR/D26.png",
+      "preview": "Thumb/D26.png"
+    },
+    "cropBoxMasterPx": [
+      180,
+      157,
+      1942,
+      2866
+    ]
+  },
+  "D27": {
+    "id": "D27",
+    "title": "Повторная сверка по сведениям клиента",
+    "category": "Банковский документ",
+    "receivedOrCreated": "2026-11-17T10:39:00+03:00",
+    "event": "E15",
+    "visibleAfter": "S06c.enter",
+    "scope": "main",
+    "assets": {
+      "pdf": "PDF/D27.pdf",
+      "master": "PNG/D27.png",
+      "reader": "VR/D27.png",
+      "preview": "Thumb/D27.png"
+    },
+    "cropBoxMasterPx": [
+      160,
+      157,
+      1942,
+      2865
+    ],
+    "annex": {
+      "requires": "",
+      "text": "Предел сверки определяется известными идентификаторами. Роль Ракитова остаётся предметом уточнения.",
+      "law": "laterBenefit"
+    }
+  },
+  "D28": {
+    "id": "D28",
+    "title": "Журнал кассового контроля",
+    "category": "Банковский документ",
+    "receivedOrCreated": "2026-11-17T09:20:00+03:00",
+    "event": "E07",
+    "visibleAfter": "S02b.enter",
+    "scope": "main",
+    "assets": {
+      "pdf": "PDF/D28.pdf",
+      "master": "PNG/D28.png",
+      "reader": "VR/D28.png",
+      "preview": "Thumb/D28.png"
+    },
+    "cropBoxMasterPx": [
+      160,
+      157,
+      1942,
+      2866
+    ]
+  },
+  "D29": {
+    "id": "D29",
+    "title": "Проверка электронных реквизитов",
+    "category": "Банковский документ",
+    "receivedOrCreated": "2026-11-18T08:37:00+03:00",
+    "event": "E24",
+    "visibleAfter": "S09b.enter",
+    "scope": "main",
+    "assets": {
+      "pdf": "PDF/D29.pdf",
+      "master": "PNG/D29.png",
+      "reader": "VR/D29.png",
+      "preview": "Thumb/D29.png"
+    },
+    "cropBoxMasterPx": [
+      180,
+      157,
+      1942,
+      2866
+    ]
+  },
+  "D30": {
+    "id": "D30",
+    "title": "Регистрация выдачи справки",
+    "category": "Банковский документ",
+    "receivedOrCreated": "2026-11-18T08:45:00+03:00",
+    "event": "E26",
+    "visibleAfter": "S10a.enter",
+    "scope": "main",
+    "assets": {
+      "pdf": "PDF/D30.pdf",
+      "master": "PNG/D30.png",
+      "reader": "VR/D30.png",
+      "preview": "Thumb/D30.png"
+    },
+    "cropBoxMasterPx": [
+      180,
+      157,
+      1942,
+      2866
+    ]
+  },
+  "D31": {
+    "id": "D31",
+    "title": "Квитанция о непринятии ФЭС",
+    "category": "Банковский документ",
+    "receivedOrCreated": "2026-11-17T14:20:00+03:00",
+    "event": "EV1",
+    "visibleAfter": "V01a.enter",
+    "scope": "V01",
+    "assets": {
+      "pdf": "PDF/D31.pdf",
+      "master": "PNG/D31.png",
+      "reader": "VR/D31.png",
+      "preview": "Thumb/D31.png"
+    },
+    "cropBoxMasterPx": [
+      180,
+      156,
+      1941,
+      2866
+    ]
+  },
+  "D32": {
+    "id": "D32",
+    "title": "Принятие вновь сформированного ФЭС",
+    "category": "Банковский документ",
+    "receivedOrCreated": "2026-11-17T14:42:00+03:00",
+    "event": "EV2",
+    "visibleAfter": "V01.report",
+    "scope": "V01",
+    "assets": {
+      "pdf": "PDF/D32.pdf",
+      "master": "PNG/D32.png",
+      "reader": "VR/D32.png",
+      "preview": "Thumb/D32.png"
+    },
+    "cropBoxMasterPx": [
+      180,
+      155,
+      1941,
+      2866
+    ]
+  },
+  "D33": {
+    "id": "D33",
+    "title": "Предложение по распоряжению Р-205",
+    "category": "Банковский документ",
+    "receivedOrCreated": "2026-11-18T10:42:00+03:00",
+    "event": "EX04",
+    "visibleAfter": "X01c.enter",
+    "scope": "X01",
+    "assets": {
+      "pdf": "PDF/D33.pdf",
+      "master": "PNG/D33.png",
+      "reader": "VR/D33.png",
+      "preview": "Thumb/D33.png"
+    },
+    "cropBoxMasterPx": [
+      178,
+      156,
+      1942,
+      2866
+    ]
+  },
+  "D34": {
+    "id": "D34",
+    "title": "Решение об отказе в операции",
+    "category": "Банковский документ",
+    "receivedOrCreated": "2026-11-18T10:48:00+03:00",
+    "event": "EX05",
+    "visibleAfter": "X01c.enter",
+    "scope": "X01",
+    "assets": {
+      "pdf": "PDF/D34.pdf",
+      "master": "PNG/D34.png",
+      "reader": "VR/D34.png",
+      "preview": "Thumb/D34.png"
+    },
+    "cropBoxMasterPx": [
+      179,
+      154,
+      1943,
+      2866
+    ]
+  },
+  "D35": {
+    "id": "D35",
+    "title": "ФЭС о случае отказа и квитанция",
+    "category": "Банковский документ",
+    "receivedOrCreated": "2026-11-18T11:04:00+03:00",
+    "event": "EX07",
+    "visibleAfter": "X01d.enter",
+    "scope": "X01",
+    "assets": {
+      "pdf": "PDF/D35.pdf",
+      "master": "PNG/D35.png",
+      "reader": "VR/D35.png",
+      "preview": "Thumb/D35.png"
+    },
+    "cropBoxMasterPx": [
+      180,
+      156,
+      1942,
+      2866
+    ]
+  },
+  "D36": {
+    "id": "D36",
+    "title": "Уведомление клиенту об отказе",
+    "category": "Переписка",
+    "receivedOrCreated": "2026-11-18T11:08:00+03:00",
+    "event": "EX08",
+    "visibleAfter": "X01d.enter",
+    "scope": "X01",
+    "assets": {
+      "pdf": "PDF/D36.pdf",
+      "master": "PNG/D36.png",
+      "reader": "VR/D36.png",
+      "preview": "Thumb/D36.png"
+    },
+    "cropBoxMasterPx": [
+      180,
+      154,
+      1942,
+      2866
+    ]
+  },
+  "D37": {
+    "id": "D37",
+    "title": "Рассмотрение дополнительных сведений",
+    "category": "Банковский документ",
+    "receivedOrCreated": "2026-11-18T12:00:00+03:00",
+    "event": "EX10",
+    "visibleAfter": "X01.report",
+    "scope": "X01",
+    "assets": {
+      "pdf": "PDF/D37.pdf",
+      "master": "PNG/D37.png",
+      "reader": "VR/D37.png",
+      "preview": "Thumb/D37.png"
+    },
+    "cropBoxMasterPx": [
+      179,
+      155,
+      1942,
+      2866
+    ]
+  },
+  "D38": {
+    "id": "D38",
+    "title": "Журнал распоряжения Р-205",
+    "category": "Банковский документ",
+    "receivedOrCreated": "2026-11-18T12:01:00+03:00",
+    "event": "EX11",
+    "visibleAfter": "X01.report",
+    "scope": "X01",
+    "assets": {
+      "pdf": "PDF/D38.pdf",
+      "master": "PNG/D38.png",
+      "reader": "VR/D38.png",
+      "preview": "Thumb/D38.png"
+    },
+    "cropBoxMasterPx": [
+      179,
+      156,
+      1942,
+      2866
+    ],
+    "annex": {
+      "requires": "",
+      "text": "Проверьте влияние отказа и новых сведений на действующую оценку риска. Зафиксируйте решение и его основания.",
+      "law": "riskFactors"
+    }
+  },
+  "D39": {
+    "id": "D39",
+    "title": "Первое сообщение клиента",
+    "category": "Переписка",
+    "receivedOrCreated": "2026-11-17T09:22:00+03:00",
+    "event": "E08",
+    "visibleAfter": "S04a.enter",
+    "scope": "main",
+    "assets": {
+      "pdf": "PDF/D39.pdf",
+      "master": "PNG/D39.png",
+      "reader": "VR/D39.png",
+      "preview": "Thumb/D39.png"
+    },
+    "cropBoxMasterPx": [
+      180,
+      154,
+      1942,
+      2866
+    ]
+  },
+  "D40": {
+    "id": "D40",
+    "title": "Запрос без приложенного согласия",
+    "category": "Следственный орган",
+    "receivedOrCreated": "2026-11-18T08:35:00+03:00",
+    "event": "EV3",
+    "visibleAfter": "V02a.enter",
+    "scope": "V02",
+    "assets": {
+      "pdf": "PDF/D40.pdf",
+      "master": "PNG/D40.png",
+      "reader": "VR/D40.png",
+      "preview": "Thumb/D40.png"
+    },
+    "cropBoxMasterPx": [
+      180,
+      154,
+      1942,
+      2866
+    ]
+  },
+  "D41": {
+    "id": "D41",
+    "title": "ФЭС о подозрительных действиях по новому распоряжению",
+    "category": "Банковский документ",
+    "receivedOrCreated": "2026-11-18T11:07:00+03:00",
+    "event": "EX14",
+    "visibleAfter": "X01d.enter",
+    "scope": "X01",
+    "assets": {
+      "pdf": "PDF/D41.pdf",
+      "master": "PNG/D41.png",
+      "reader": "VR/D41.png",
+      "preview": "Thumb/D41.png"
+    },
+    "cropBoxMasterPx": [
+      179,
+      155,
+      1941,
+      2865
+    ]
+  }
+}

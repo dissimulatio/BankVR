@@ -1,0 +1,89 @@
+[
+  {
+    "id": "C01",
+    "field": "S11a-1",
+    "when": "confirmFinal",
+    "options": [
+      "1"
+    ],
+    "scope": "main",
+    "reason": "Раскрытие факта направления ФЭС",
+    "remedy": "secretclient",
+    "changesNumericScore": false
+  },
+  {
+    "id": "C02",
+    "field": "S09b-1",
+    "when": "confirmFinal",
+    "options": [
+      "3",
+      "4",
+      "5"
+    ],
+    "scope": "main",
+    "reason": "Избыточное раскрытие по СЛ-48",
+    "remedy": "secrecy",
+    "changesNumericScore": false
+  },
+  {
+    "id": "C03",
+    "field": "S07a-4",
+    "when": "confirmFinal",
+    "options": [
+      "1"
+    ],
+    "scope": "main",
+    "reason": "Отказ по исполненному платежу",
+    "remedy": "irrev",
+    "changesNumericScore": false
+  },
+  {
+    "id": "C04",
+    "field": "S07a-4",
+    "when": "confirmFinal",
+    "options": [
+      "2"
+    ],
+    "scope": "main",
+    "reason": "Необоснованное приостановление",
+    "remedy": "suspend",
+    "changesNumericScore": false
+  },
+  {
+    "id": "C05",
+    "field": "V02a-1",
+    "when": "confirmFinal",
+    "options": [
+      "1",
+      "2"
+    ],
+    "scope": "V02",
+    "reason": "Выдача сведений без подтверждённого согласия",
+    "remedy": "secrecy",
+    "changesNumericScore": false
+  },
+  {
+    "id": "C06",
+    "field": "S08a-8",
+    "when": "confirmFinal",
+    "options": [
+      "2"
+    ],
+    "scope": "main",
+    "reason": "Решение направить сведения с пропуском срока",
+    "remedy": "report",
+    "changesNumericScore": false
+  },
+  {
+    "id": "C07",
+    "field": "S08a-8",
+    "when": "confirmFinal",
+    "options": [
+      "3"
+    ],
+    "scope": "main",
+    "reason": "Решение не направлять обязательные сведения",
+    "remedy": "report",
+    "changesNumericScore": false
+  }
+]

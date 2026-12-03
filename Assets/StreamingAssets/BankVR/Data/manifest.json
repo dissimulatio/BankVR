@@ -1,0 +1,58 @@
+{
+  "schemaVersion": "1.0",
+  "version": "1.0",
+  "caseId": "IR-261117-04",
+  "entry": "S01a",
+  "language": "ru-RU",
+  "timezone": "Europe/Moscow",
+  "offline": true,
+  "index": "index.json",
+  "files": {
+    "case_data": "Data/case_data.json",
+    "documents": "Data/documents.json",
+    "stages": "Data/stages.json",
+    "forms": "Data/forms.json",
+    "answers": "Data/answers.json",
+    "hints": "Data/hints.json",
+    "timeline": "Data/timeline.json",
+    "legislation": "Data/legislation.json",
+    "scoring": "Data/scoring.json",
+    "critical_errors": "Data/critical_errors.json",
+    "demo_mode": "Data/demo_mode.json",
+    "test_cases": "Data/test_cases.json",
+    "variants": "Data/variants.json"
+  },
+  "modes": [
+    "training",
+    "exam",
+    "demo"
+  ],
+  "unityTarget": "Android ARM64 / OpenXR / XR Interaction Toolkit / Meta Quest 3",
+  "art": {
+    "desktop": "Review/Desktop.jpg",
+    "flow": "Review/MoneyFlow.png"
+  },
+  "reviewGates": {
+    "main.report": [
+      "D22"
+    ],
+    "X01.report": [
+      "D37",
+      "D38"
+    ],
+    "V01.report": [
+      "D32"
+    ]
+  },
+  "description": "Розничный клиент. Проверка источников наличных и цели двух зарубежных переводов в течение смены.",
+  "difficulty": "Базовая подготовка с самостоятельным финансовым анализом",
+  "subject": "ПОД/ФТ",
+  "assetRoot": ".",
+  "activeProgress": [
+    "Текущее поручение",
+    "Номер этапа",
+    "Доступные документы",
+    "Решение передано / проект",
+    "Количество заполненных полей"
+  ]
+}

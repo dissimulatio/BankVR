@@ -1,0 +1,13 @@
+{
+  "name": "BankVR.Runtime",
+  "rootNamespace": "BankVR",
+  "references": [
+    "UnityEngine.UI",
+    "Unity.InputSystem",
+    "Unity.XR.CoreUtils",
+    "Unity.XR.Interaction.Toolkit",
+    "Unity.XR.Management",
+    "Unity.RenderPipelines.Universal.Runtime",
+    "Unity.RenderPipelines.Core.Runtime"
+  ]
+}
