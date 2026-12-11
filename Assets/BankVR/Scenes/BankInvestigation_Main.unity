@@ -5218,7 +5218,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   courseFolder: BankVR
   interfaceFont: {fileID: 12800000, guid: 74659ee25ae071836620f32e3f580607, type: 3}
-  rayMaterial: {fileID: 2100000, guid: 7e56c8dc752592de00ef6592997e23d3, type: 2}
+  rayMaterial: {fileID: 2100000, guid: 222e35bfe063d04c409f051012a5037c, type: 2}
   monitor: {fileID: 10000137}
 --- !u!114 &11400001
 MonoBehaviour:

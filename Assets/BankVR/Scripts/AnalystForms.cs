@@ -188,7 +188,7 @@ namespace BankVR
                 float h=Mathf.Max(48,l.preferredHeight+16);l.rectTransform.sizeDelta=new Vector2(textWidth,h-12);
                 item.sizeDelta=new Vector2(body.width-16,h);body.Reserve(h+5);
                 labels[key]=ui.Label(item,"",9,0,46,h,20,DesktopWidgets.Teal,true,TextAnchor.MiddleCenter);
-                var button=item.gameObject.AddComponent<Button>();button.targetGraphic=item.GetComponent<Image>();
+                var button=DesktopWidgets.AttachButton(item);
                 button.onClick.AddListener(()=>
                 {
                     if(widget=="single"){selected.Clear();selected.Add(key);}

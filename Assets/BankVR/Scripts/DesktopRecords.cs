@@ -103,7 +103,7 @@ namespace BankVR
         {
             float y=body.Reserve(49),w=body.width-12;
             var row=ui.Block(body.content,cells[0],6,y,w,47,open==null?DesktopWidgets.Pale:DesktopWidgets.White,open!=null);
-            if(open!=null){var b=row.gameObject.AddComponent<Button>();b.targetGraphic=row.GetComponent<Image>();b.onClick.AddListener(()=>open());}
+            if(open!=null){var b=DesktopWidgets.AttachButton(row);b.onClick.AddListener(()=>open());}
             float[] fractions={.13f,.23f,.13f,.17f,.17f,.17f};float x=0;
             for(int i=0;i<cells.Length;i++){
                 float cw=i==cells.Length-1?w-x:w*fractions[i];
@@ -128,7 +128,7 @@ namespace BankVR
                 string when=CaseTime(item.time)+"\n"+kind;
                 float h=Mathf.Max(body.ButtonHeight(caption,textWidth,18),body.ButtonHeight(when,col-14,16));
                 var row=ui.Block(body.content,item.title+" · "+kind,6,body.Reserve(h+5),body.width-12,h,DesktopWidgets.White,true);
-                var button=row.gameObject.AddComponent<Button>();button.targetGraphic=row.GetComponent<Image>();button.onClick.AddListener(()=>JournalCard(rows,index));
+                var button=DesktopWidgets.AttachButton(row);button.onClick.AddListener(()=>JournalCard(rows,index));
                 ui.Label(row,when,10,0,col-14,h,16,DesktopWidgets.Muted);
                 ui.Label(row,caption,col,0,textWidth,h,18,DesktopWidgets.Teal);
             }

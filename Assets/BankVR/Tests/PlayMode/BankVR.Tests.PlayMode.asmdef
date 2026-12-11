@@ -2,7 +2,10 @@
   "name": "BankVR.Tests.PlayMode",
   "references": [
     "BankVR.Runtime",
-    "UnityEngine.UI"
+    "UnityEngine.UI",
+    "Unity.InputSystem",
+    "Unity.XR.CoreUtils",
+    "Unity.XR.Interaction.Toolkit"
   ],
   "optionalUnityReferences": [
     "TestAssemblies"

@@ -17,7 +17,7 @@ namespace BankVR
         XROrigin origin;
         Camera eyes;
         bool calibrated;
-        public Camera CreateRig(Material rayMaterial)
+        public Camera CreateRig(Material rayMaterial, bool trackedInput, Transform terminalSurface)
         {
             var rig=new GameObject("Позиция аналитика");
             rig.transform.SetParent(transform,false);
@@ -28,7 +28,7 @@ namespace BankVR
             head.AddComponent<UnityEngine.Rendering.Universal.UniversalAdditionalCameraData>();
             eyes.fieldOfView=53; eyes.clearFlags=CameraClearFlags.SolidColor;eyes.backgroundColor=new Color(.65f,.75f,.79f);
             Application.targetFrameRate=72;
-            if(!XRSettings.isDeviceActive && Application.platform!=RuntimePlatform.Android)
+            if(!trackedInput)
             {
                 head.transform.position=Seat;head.transform.LookAt(new Vector3(0,1.06f,.042f));return eyes;
             }
@@ -37,8 +37,9 @@ namespace BankVR
             origin.RequestedTrackingOriginMode=XROrigin.TrackingOriginMode.Device;origin.CameraYOffset=0;
             rig.transform.position=Seat;
             Pose(head,"<XRHMD>/centerEyePosition","<XRHMD>/centerEyeRotation");
-            rig.AddComponent<XRInteractionManager>();
-            Hand(offset.transform,"LeftHand",rayMaterial);Hand(offset.transform,"RightHand",rayMaterial);
+            var manager = rig.AddComponent<XRInteractionManager>();
+            Hand(offset.transform, true, rayMaterial, manager, terminalSurface);
+            Hand(offset.transform, false, rayMaterial, manager, terminalSurface);
             rig.SetActive(true);
             return eyes;
         }
@@ -52,12 +53,25 @@ namespace BankVR
             pose.positionInput=new InputActionProperty(Action("Позиция",position,InputActionType.Value));
             pose.rotationInput=new InputActionProperty(Action("Поворот",rotation,InputActionType.Value));
         }
-        void Hand(Transform parent,string hand,Material material)
+        void Hand(Transform parent, bool left, Material material, XRInteractionManager manager, Transform terminalSurface)
         {
+            string hand = left ? "LeftHand" : "RightHand";
             string device="<XRController>{"+hand+"}";
-            var go=new GameObject(hand);go.transform.SetParent(parent,false);
-            Pose(go,device+"/pointerPosition",device+"/pointerRotation");
-            var ray=go.AddComponent<XRRayInteractor>();ray.enableUIInteraction=true;ray.maxRaycastDistance=3;
+            var grip = new GameObject(hand + " Grip");
+            grip.transform.SetParent(parent, false);
+            Pose(grip, device + "/devicePose/position", device + "/devicePose/rotation");
+            string modelPath = "Controllers/TouchPlus" + (left ? "Left" : "Right");
+            var model = Instantiate(Resources.Load<GameObject>(modelPath), grip.transform, false);
+            var go = new GameObject(hand + " Aim");
+            go.transform.SetParent(parent, false);
+            Pose(go, device + "/pointer/position", device + "/pointer/rotation");
+            var ray = go.AddComponent<TerminalRayInteractor>();
+            ray.TerminalSurface = terminalSurface;
+            ray.interactionManager = manager;
+            ray.enableUIInteraction = false;
+            ray.maxRaycastDistance = 3;
+            ray.interactionLayers = 0; // The terminal only accepts UI input.
+            ray.raycastTriggerInteraction = QueryTriggerInteraction.Ignore;
             ray.raycastMask=Physics.DefaultRaycastLayers;
             var reader=new XRInputButtonReader("Курок","Усилие",true,XRInputButtonReader.InputSourceMode.InputAction);
             reader.inputActionPerformed=Action("Нажатие "+hand,device+"/triggerPressed",InputActionType.Button);
@@ -67,7 +81,10 @@ namespace BankVR
             scroll.inputAction=Action("Прокрутка "+hand,device+"/primary2DAxis",InputActionType.Value);
             ray.uiScrollInput=scroll;
             var visual=go.AddComponent<PointerBeam>();
-            visual.Initialize(ray,material,Action("Отслеживание "+hand,device+"/isTracked",InputActionType.Button));
+            visual.Initialize(ray, model, material,
+                Action(hand + " Grip Tracking", device + "/devicePose/trackingState", InputActionType.Value),
+                Action(hand + " Aim Tracking", device + "/pointer/trackingState", InputActionType.Value),
+                reader.inputActionPerformed, left);
         }
         public void Recenter()
         {

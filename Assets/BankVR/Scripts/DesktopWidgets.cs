@@ -42,12 +42,25 @@ namespace BankVR
             return t;
         }
 
+        public static Button AttachButton(RectTransform row)
+        {
+            var button = row.gameObject.AddComponent<Button>();
+            button.targetGraphic = row.GetComponent<Image>();
+            var colors = button.colors;
+            colors.highlightedColor = new Color(.80f, .94f, .90f);
+            colors.pressedColor = new Color(.55f, .79f, .71f);
+            colors.fadeDuration = .06f;
+            button.colors = colors;
+            var navigation = button.navigation;
+            navigation.mode = Navigation.Mode.None;
+            button.navigation = navigation;
+            return button;
+        }
+
         public Button Button(Transform parent,string title,float x,float y,float w,float h, Color bg,Color fg,Action click,int size=20, bool left=false)
         {
             var r = Block(parent,title,x,y,w,h,bg,true);
-            var b = r.gameObject.AddComponent<Button>(); b.targetGraphic = r.GetComponent<Image>();
-            var cs = b.colors; cs.highlightedColor = new Color(.83f,.94f,.91f); cs.pressedColor = new Color(.67f,.84f,.79f);
-            cs.fadeDuration = .06f; b.colors = cs; var nav = b.navigation; nav.mode = Navigation.Mode.None; b.navigation = nav;
+            var b = AttachButton(r);
             b.onClick.AddListener(() => { AudioManager.Play("Click"); click?.Invoke(); });
             Label(r,title,12,0,w-24,h,size,fg,false,left ? TextAnchor.MiddleLeft : TextAnchor.MiddleCenter);
             b.interactable = click != null;

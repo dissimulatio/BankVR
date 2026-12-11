@@ -54,7 +54,7 @@ namespace BankVR.Editor
             if(host==null) {host=new GameObject("BankVR.Terminal"); Undo.RegisterCreatedObjectUndo(host,"Создать терминал");}
             var controller=host.GetComponent<BankComputerController>()??Undo.AddComponent<BankComputerController>(host);
             controller.interfaceFont=AssetDatabase.LoadAssetAtPath<Font>(Root+"Fonts/DejaVuSans.ttf");
-            controller.rayMaterial=AssetDatabase.LoadAssetAtPath<Material>(Root+"Materials/mint.mat");
+            controller.rayMaterial=AssetDatabase.LoadAssetAtPath<Material>(Root+"Materials/QuestPointer.mat");
             int main=Array.FindIndex(layout.slots,s=>s.model=="Monitor");
             controller.monitor=scene.GetRootGameObjects().Single(go=>go.name=="BV"+main.ToString("000")+"_Monitor").transform;
             var lighting=host.GetComponent<OfficeLightmaps>()??Undo.AddComponent<OfficeLightmaps>(host);
@@ -81,6 +81,9 @@ namespace BankVR.Editor
                 var key="BV"+i.ToString("000")+"_"+layout.slots[i].model;
                 var obj=names[key].Single();var mesh=obj.GetComponent<MeshFilter>().sharedMesh;
                 var mats=obj.GetComponent<MeshRenderer>().sharedMaterials;
+                var blocker = obj.GetComponent<MeshCollider>();
+                if (blocker == null || blocker.sharedMesh != mesh || !blocker.enabled || blocker.isTrigger)
+                    throw new InvalidDataException(key + " • проверьте коллайдер препятствия.");
                 if(mesh==null || mesh.vertexCount<3 || mesh.uv2.Length!=mesh.vertexCount ||
                     mesh.subMeshCount!=mats.Length || mats.Any(m=>m==null || m.shader==null))
                     throw new InvalidDataException(key+" • проверьте сетку, UV2 и материалы.");
@@ -88,12 +91,20 @@ namespace BankVR.Editor
             var terminal=names["BankVR.Terminal"].Single().GetComponent<BankComputerController>();
             if(terminal==null || terminal.interfaceFont==null || terminal.rayMaterial==null || terminal.monitor==null ||
                 Resources.Load<Texture2D>("Lighting/OfficeLight")==null) throw new InvalidDataException("Ресурсы терминала.");
+            foreach (var side in new[] { "Left", "Right" })
+            {
+                var model = Resources.Load<GameObject>("Controllers/TouchPlus" + side);
+                if (model == null || model.GetComponent<MeshFilter>()?.sharedMesh == null ||
+                    model.GetComponent<MeshRenderer>()?.sharedMaterial?.mainTexture == null ||
+                    model.GetComponentInChildren<Collider>() != null)
+                    throw new InvalidDataException("Проверьте модель Touch Plus " + side);
+            }
             ScenarioData.FromDirectory(Path.Combine(Application.streamingAssetsPath, terminal.courseFolder));
             Debug.Log("BankVR: проверены "+layout.slots.Length+" размещений, материалы, UV2 и сценарий.");
         }
 
-        [MenuItem("Tools/BankVR/Build Quest APK")]
-        public static void BuildQuest()
+        [MenuItem("Tools/BankVR/Prepare Quest Build")]
+        public static void PrepareQuest()
         {
             if(!BuildPipeline.IsBuildTargetSupported(BuildTargetGroup.Android,BuildTarget.Android))
                 throw new InvalidOperationException("Установите Android Build Support, SDK, NDK и OpenJDK для этого Editor.");
@@ -113,7 +124,9 @@ namespace BankVR.Editor
                 feature.enabled=true;EditorUtility.SetDirty(feature);
             }
             EditorUtility.SetDirty(xr);AssetDatabase.SaveAssets();
+#if UNITY_6000_0_OR_NEWER
             PlayerSettings.Android.applicationEntry=AndroidApplicationEntry.GameActivity;
+#endif
             PlayerSettings.Android.targetArchitectures=AndroidArchitecture.ARM64;
             PlayerSettings.SetScriptingBackend(UnityEditor.Build.NamedBuildTarget.Android,ScriptingImplementation.IL2CPP);
             PlayerSettings.SetUseDefaultGraphicsAPIs(BuildTarget.Android,false);
@@ -122,6 +135,12 @@ namespace BankVR.Editor
             UnityEditor.XR.OpenXR.OpenXRProjectValidation.GetCurrentValidationIssues(issues,BuildTargetGroup.Android);
             foreach(var issue in issues)Debug.LogWarning("BankVR XR validation: "+(issue.error?"ERROR ":"NOTE ")+issue.message);
             if(issues.Any(i=>i.error))throw new InvalidOperationException("Нужно исправить обязательные правила Android OpenXR.");
+        }
+
+        [MenuItem("Tools/BankVR/Build Quest APK")]
+        public static void BuildQuest()
+        {
+            PrepareQuest();
             Directory.CreateDirectory("Builds");
             var report=BuildPipeline.BuildPlayer(new[]{ScenePath},"Builds/BankVR-Quest3.apk",BuildTarget.Android,BuildOptions.None);
             if(report.summary.result!=BuildResult.Succeeded) throw new InvalidOperationException("Ошибка сборки. См. Console и Editor.log.");

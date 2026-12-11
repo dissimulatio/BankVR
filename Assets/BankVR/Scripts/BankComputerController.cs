@@ -25,10 +25,11 @@ namespace BankVR
         bool animating;
         float fittedAspect;
 
-        void Start()
+        protected virtual bool UseTrackedInput => Application.platform == RuntimePlatform.Android || UnityEngine.XR.XRSettings.isDeviceActive;
+
+        protected void Start()
         {
             gameObject.AddComponent<AudioManager>();
-            eyes = gameObject.AddComponent<VRPlayerController>().CreateRig(rayMaterial);
             var events=EventSystem.current;
             if(events==null){
                 events=new GameObject("Р’РІРѕРґ С‚РµСЂРјРёРЅР°Р»Р°",typeof(EventSystem)).GetComponent<EventSystem>();
@@ -37,7 +38,9 @@ namespace BankVR
             var input=events.GetComponent<XRUIInputModule>()??events.gameObject.AddComponent<XRUIInputModule>();
             foreach(var module in events.GetComponents<BaseInputModule>())
                 if(module!=input)module.enabled=false;
-            input.enableMouseInput=true; input.enableXRInput=true; input.enableBuiltinActionsAsFallback=true;
+            display=(RectTransform)new GameObject("Монитор • рабочий стол",typeof(RectTransform),typeof(Canvas)).transform;
+            eyes = gameObject.AddComponent<VRPlayerController>().CreateRig(rayMaterial, UseTrackedInput, display);
+            input.enableMouseInput=!UseTrackedInput; input.enableXRInput=true; input.enableBuiltinActionsAsFallback=true;
             display=(RectTransform)new GameObject("РњРѕРЅРёС‚РѕСЂ вЂў СЂР°Р±РѕС‡РёР№ СЃС‚РѕР»",typeof(RectTransform),typeof(Canvas)).transform;
             display.SetParent(transform,false);
             display.sizeDelta=new Vector2(1200,675); display.SetPositionAndRotation(DockPosition,DockRotation);
@@ -47,7 +50,10 @@ namespace BankVR
             var scaler=display.gameObject.AddComponent<CanvasScaler>();
             scaler.dynamicPixelsPerUnit=2;
             display.gameObject.AddComponent<GraphicRaycaster>();
-            display.gameObject.AddComponent<TrackedDeviceGraphicRaycaster>();
+            var trackedRaycaster = display.gameObject.AddComponent<TrackedDeviceGraphicRaycaster>();
+            trackedRaycaster.checkFor3DOcclusion = true;
+            trackedRaycaster.blockingMask = Physics.DefaultRaycastLayers;
+            trackedRaycaster.raycastTriggerInteraction = QueryTriggerInteraction.Ignore;
             
             var font=interfaceFont!=null?interfaceFont:Resources.GetBuiltinResource<Font>("LegacyRuntime.ttf");
             display.gameObject.AddComponent<BankDesktopUI>().Initialize(this,courseFolder,font);
