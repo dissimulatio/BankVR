@@ -239,7 +239,9 @@ namespace BankVR.Tests
                         foreach(var b in Buttons().Where(b=>b.name.StartsWith("Вариант ")))AssertInView(b);
                     if(evidence && id=="S02a-4"){
                         AssertInView(Buttons().Single(b=>b.name=="В поле"));
-                        Click("Калькулятор");Click("2");Click("+");Click("3");Click("=");Click("В поле");
+                        Click("Калькулятор");Click("2");Click("+");Click("C");Click("3");Click("=");Click("В поле");
+                        Assert.IsTrue(Buttons().Single(b=>b.name=="В поле").GetComponentInParent<ScrollRect>().GetComponentsInChildren<Text>().Any(x=>x.text=="Поле   3"));
+                        Click("C");Click("2");Click("+");Click("3");Click("=");Click("В поле");
                         Assert.IsTrue(Buttons().Single(b=>b.name=="В поле").GetComponentInParent<ScrollRect>().GetComponentsInChildren<Text>().Any(x=>x.text=="Поле   5"));
                         Capture("field-main-S02a-4-calculator");Click("Ввод в поле");Click("C");
                     }
@@ -411,6 +413,19 @@ namespace BankVR.Tests
             Click("Заменить");Click("Отмена");yield return WaitImages(2);
             Click("Заменить");Click("Подтверждение трансграничного перевода (D06)");yield return WaitImages(2);
             Assert.IsTrue(UnityEngine.Object.FindObjectsByType<Text>(FindObjectsSortMode.None).Any(t=>t.text.EndsWith("(D06)")));
+        }
+        [UnityTest] public IEnumerator NewSessionClearsPreviousHint()
+        {
+            yield return Menu();
+            string hint=ScenarioManager.Start(data,"training").Hint("S01a-1",1);
+            Assert.IsNotEmpty(hint);
+            bool HintVisible()=>UnityEngine.Object.FindObjectsByType<Text>(FindObjectsSortMode.None).Any(t=>t.text==hint);
+            Click("Начать обучение");Click("Ориентир");
+            yield return null;
+            Assert.IsTrue(HintVisible());
+            Click("Главное меню");Click("Начать обучение");
+            yield return null;
+            Assert.IsFalse(HintVisible());
         }
         [UnityTest] public IEnumerator TrainingAndPractice()
         {

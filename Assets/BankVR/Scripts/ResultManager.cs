@@ -39,9 +39,19 @@ namespace BankVR
                 try
                 {
                     var m=new ScenarioManager(d,(JObject)ScenarioData.Parse(File.ReadAllText(path)));var id=(string)m.State["sessionId"];
-                    if(!sessions.TryGetValue(id,out var old) || (long)m.State["revision"]>(long)old.State["revision"])sessions[id]=m;
+                    var state=m.State;
+                    if(state["revision"]?.Type!=JTokenType.Integer)continue;
+                    long revision=(long)state["revision"];
+                    if(revision<1 || revision==long.MaxValue)continue;
+                    var seconds=state["activeSeconds"];
+                    if(seconds?.Type!=JTokenType.Integer && seconds?.Type!=JTokenType.Float)continue;
+                    double duration=(double)seconds;
+                    if(!(duration>=0 && duration<TimeSpan.MaxValue.TotalSeconds))continue;
+                    var field=state["view"]["field"];
+                    if(field!=null && (field.Type!=JTokenType.Integer || (int)field<0))continue;
+                    if(!sessions.TryGetValue(id,out var old) || revision>(long)old.State["revision"])sessions[id]=m;
                 }
-                catch(Exception e) when(e is IOException || e is JsonException || e is ArgumentException || e is InvalidDataException || e is InvalidCastException || e is NullReferenceException) {}
+                catch(Exception e) when(e is IOException || e is JsonException || e is ArgumentException || e is InvalidDataException || e is InvalidCastException || e is FormatException || e is OverflowException || e is NullReferenceException) {}
             }
             return sessions.Values.ToList();
         }

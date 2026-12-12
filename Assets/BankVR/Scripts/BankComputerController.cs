@@ -38,13 +38,17 @@ namespace BankVR
             var input=events.GetComponent<XRUIInputModule>()??events.gameObject.AddComponent<XRUIInputModule>();
             foreach(var module in events.GetComponents<BaseInputModule>())
                 if(module!=input)module.enabled=false;
-            display=(RectTransform)new GameObject("Монитор • рабочий стол",typeof(RectTransform),typeof(Canvas)).transform;
-            eyes = gameObject.AddComponent<VRPlayerController>().CreateRig(rayMaterial, UseTrackedInput, display);
-            input.enableMouseInput=!UseTrackedInput; input.enableXRInput=true; input.enableBuiltinActionsAsFallback=true;
+            bool trackedInput=UseTrackedInput;
+            input.enableMouseInput=!trackedInput;
+            input.enableXRInput=trackedInput;
+            input.enableBuiltinActionsAsFallback=true;
+            input.enabled=true;
+
             display=(RectTransform)new GameObject("РњРѕРЅРёС‚РѕСЂ вЂў СЂР°Р±РѕС‡РёР№ СЃС‚РѕР»",typeof(RectTransform),typeof(Canvas)).transform;
             display.SetParent(transform,false);
             display.sizeDelta=new Vector2(1200,675); display.SetPositionAndRotation(DockPosition,DockRotation);
             display.localScale=Vector3.one*(MonitorWidth/1200f);
+            eyes = gameObject.AddComponent<VRPlayerController>().CreateRig(rayMaterial, trackedInput, display);
             var canvas=display.GetComponent<Canvas>();canvas.renderMode=RenderMode.WorldSpace;canvas.worldCamera=eyes;
             // The physical panel keeps its uniform scale. Rasterize dynamic glyphs at a higher density.
             var scaler=display.gameObject.AddComponent<CanvasScaler>();

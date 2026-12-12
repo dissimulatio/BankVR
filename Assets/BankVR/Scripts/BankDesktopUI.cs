@@ -139,6 +139,10 @@ namespace BankVR
         }
         void Resume(ScenarioManager m)
         {
+            if(!ReferenceEquals(session,m)){
+                ResetFieldEditor();correction=null;
+                listPage=lawPage=0;lawId=lawFile=null;lawText=lawQuery="";
+            }
             CloseReaders();session=m;fieldIndex=(int?)m.State["view"]["field"]??0;
             returnFromLaw=null;reviewBack=null;receiptExpanded=false;
             tab=m.Done?"Отчёт":(string)m.State["view"]["tab"]??"Задание";message="";search="";reviewId=null;pendingSkip=false;
@@ -252,9 +256,9 @@ namespace BankVR
         {
             if(session!=null){
                 session.State["activeSeconds"]=(double)session.State["activeSeconds"]+unsavedSeconds;
+                unsavedSeconds=0;
                 Remember();store.Save(session);
             }
-            unsavedSeconds=0;
         }
         void OnApplicationFocus(bool value){focused=value;if(!value)Flush();}
         void OnApplicationPause(bool value){paused=value;if(value)Flush();}

@@ -96,6 +96,10 @@ namespace BankVR.Tests
             Assert.AreEqual(1, Object.FindObjectsByType<XRUIInputModule>(FindObjectsSortMode.None).Length);
             var rays = Object.FindObjectsByType<XRRayInteractor>(FindObjectsSortMode.None);
             Assert.AreEqual(2, rays.Length);
+            var terminal = Object.FindFirstObjectByType<BankComputerController>();
+            var desk = terminal.GetComponentInChildren<BankDesktopUI>().transform;
+            foreach (var ray in rays)
+                Assert.AreSame(desk, ((TerminalRayInteractor)ray).TerminalSurface);
             Button start = null;
             float deadline = Time.realtimeSinceStartup + 30;
             while (start == null && Time.realtimeSinceStartup < deadline)
@@ -112,6 +116,13 @@ namespace BankVR.Tests
             var point = rect.TransformPoint(rect.rect.center);
             foreach (var device in new[] { left, right })
             {
+                if (device == right)
+                {
+                    terminal.ToggleSize();
+                    yield return new WaitForSecondsRealtime(.4f);
+                    Canvas.ForceUpdateCanvases();
+                    point = rect.TransformPoint(rect.rect.center);
+                }
                 string side = device == left ? "Left" : "Right";
                 var ray = rays.Single(r => r.name == side + "Hand Aim");
                 var grip = ray.transform.parent.Find(side + "Hand Grip");
@@ -141,6 +152,14 @@ namespace BankVR.Tests
                 yield return Settle();
                 Assert.AreEqual(initial + 1, clicks);
 
+                var original = desk.position;
+                desk.position -= Vector3.forward * .04f;
+                yield return Settle();
+                Assert.IsTrue(ray.TryGetCurrentUIRaycastResult(out var moved));
+                Assert.Less(Vector3.Distance(moved.worldPosition, rect.TransformPoint(rect.rect.center)), .003f);
+                desk.position = original;
+                yield return Settle();
+
                 var barrier = new GameObject("Test occluder", typeof(BoxCollider));
                 barrier.transform.position = (aim + point) * .5f;
                 barrier.transform.localScale = new Vector3(.1f, .1f, .02f);
@@ -161,6 +180,9 @@ namespace BankVR.Tests
                 yield return Settle();
                 Assert.AreEqual(initial + 1, clicks);
                 Object.Destroy(barrier);
+                yield return Settle();
+                Assert.IsTrue(ray.TryGetCurrentUIRaycastResult(out _));
+                Assert.IsTrue(marker.enabled);
 
                 Pose(device, "devicePose", gripPosition, gripRotation, false);
                 Pose(device, "pointer", local, Quaternion.identity, false);

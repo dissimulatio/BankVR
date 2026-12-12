@@ -100,7 +100,7 @@ namespace BankVR.Editor
                     throw new InvalidDataException("Проверьте модель Touch Plus " + side);
             }
             ScenarioData.FromDirectory(Path.Combine(Application.streamingAssetsPath, terminal.courseFolder));
-            Debug.Log("BankVR: проверены "+layout.slots.Length+" размещений, материалы, UV2 и сценарий.");
+            Debug.Log("BankVR: проверены объекты сцены ("+layout.slots.Length+"), материалы, UV2 и сценарий.");
         }
 
         [MenuItem("Tools/BankVR/Prepare Quest Build")]
@@ -124,9 +124,7 @@ namespace BankVR.Editor
                 feature.enabled=true;EditorUtility.SetDirty(feature);
             }
             EditorUtility.SetDirty(xr);AssetDatabase.SaveAssets();
-#if UNITY_6000_0_OR_NEWER
             PlayerSettings.Android.applicationEntry=AndroidApplicationEntry.GameActivity;
-#endif
             PlayerSettings.Android.targetArchitectures=AndroidArchitecture.ARM64;
             PlayerSettings.SetScriptingBackend(UnityEditor.Build.NamedBuildTarget.Android,ScriptingImplementation.IL2CPP);
             PlayerSettings.SetUseDefaultGraphicsAPIs(BuildTarget.Android,false);

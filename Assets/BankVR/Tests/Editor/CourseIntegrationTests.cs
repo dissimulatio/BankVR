@@ -24,6 +24,12 @@ namespace BankVR.Tests
                 Assert.Catch<System.Exception>(()=>store.Save(m));
                 Assert.AreEqual(1,(long)m.State["revision"]);Assert.AreEqual(1,store.Read(data).Count);
                 Directory.Delete(next);store.Save(m);Assert.AreEqual(2,(long)store.Read(data).Single().State["revision"]);
+                foreach(var key in new[]{"revision","activeSeconds"}){
+                    var broken=m.State.DeepClone();
+                    broken[key]="invalid";
+                    File.WriteAllText(next,broken.ToString());
+                    Assert.AreEqual(1,(long)store.Read(data).Single().State["revision"],key);
+                }
             } finally {
                 if(Directory.Exists(next))Directory.Delete(next);
                 foreach(var file in Directory.GetFiles(root))File.Delete(file);

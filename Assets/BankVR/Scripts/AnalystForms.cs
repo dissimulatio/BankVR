@@ -152,13 +152,14 @@ namespace BankVR
             Act("Применимые нормы",()=>Switch("Законодательство"));Act("Вернуться к полю",Show);
         }
         void Help(string id,int level){help=session.Hint(id,level);Flush();Show();body.scroll.verticalNormalizedPosition=0;}
-        void Field(int i){Remember();fieldIndex=i;help="";calc="";operand="";operation="";editId=null;pendingSkip=false;Show();Flush();}
+        void ResetFieldEditor(){help="";calc="";operand="";operation="";editId=null;}
+        void Field(int i){Remember();fieldIndex=i;ResetFieldEditor();pendingSkip=false;Show();Flush();}
         void Submit(string pid,bool skip)
         {
             if(pid!=session.Part)return;
             Flush();
             if(!session.Commit(pid,skip)){pendingSkip=true;Show();body.scroll.verticalNormalizedPosition=0;return;}
-            CloseReaders();fieldIndex=0;receiptExpanded=false;help="";pendingSkip=false;reviewId=null;editId=null;
+            CloseReaders();fieldIndex=0;receiptExpanded=false;ResetFieldEditor();pendingSkip=false;reviewId=null;
             tab=session.Done?"Отчёт":"Задание";message="";
             AudioManager.Play("Notice");Frame();Navigation();Show();Flush();
         }
@@ -229,7 +230,7 @@ namespace BankVR
                     if(key=="В поле"){if(computing && ScoreManager.Number(calc,out _)){value=calc;write(new JValue(value));Flush();}redraw();return;}
                     if(key=="=" || key=="+" || key=="−" || key=="×" || key=="/")
                     {
-                        if(!computing){computing=true;editId=id;calc=value;}
+                        if(!computing){computing=true;editId=id;calc=value;operand=operation="";}
                         if(operation.Length>0 && ScoreManager.Number(operand,out var a) && ScoreManager.Number(calc,out var b))
                         {
                             try{decimal result=operation=="+"?a+b:operation=="−"?a-b:operation=="×"?a*b:a/b;calc=result.ToString("0.####################",CultureInfo.InvariantCulture);}
@@ -239,6 +240,8 @@ namespace BankVR
                     }
                     else
                     {
+                        if(computing && key=="C")operand=operation="";
+                        if((key=="," || key==".") && (raw.Contains(",") || raw.Contains(".")))return;
                         raw=key=="C"?"":key=="⌫"?(raw.Length>0?raw.Substring(0,raw.Length-1):""):raw.Length<28?raw+key:raw;
                         if(computing)calc=raw;else{value=raw;write(new JValue(value));Flush();}
                     }
